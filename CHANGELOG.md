@@ -4,6 +4,13 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.13.0] - 2026-12-29
+
+### Added
+
+- Nueva línea de servicio **Soluciones basadas en la Naturaleza**, con página `/soluciones-naturaleza` y tarjeta en Servicios. La página ordena las intervenciones en tres capas (infraestructura verde, azul y gris), declara de forma explícita hasta dónde llega Geopolis y qué se externaliza (diseño de ingeniería, modelación hidráulica e hidrológica, diseño ecológico, construcción y mantención), lista las metas de la Contribución en adaptación N°5 de la NDC 2025 con sus plazos, nombra las medidas que la Guía Metodológica PACCC del Ministerio del Medio Ambiente marca como SbN, y describe el encargo en cuatro etapas (línea base, terreno, priorización, formulación y seguimiento).
+- `/soluciones-naturaleza` en el `sitemap.xml`.
+
 ## [0.12.0] - 2026-12-23
 
 ### Added
@@ -174,6 +181,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.13.0]: https://github.com/dannlebeau/geopolis/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/dannlebeau/geopolis/compare/v0.11.1...v0.12.0
 [0.11.1]: https://github.com/dannlebeau/geopolis/compare/v0.11.0...v0.11.1
 [0.11.0]: https://github.com/dannlebeau/geopolis/compare/v0.10.0...v0.11.0
