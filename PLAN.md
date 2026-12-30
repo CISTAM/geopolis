@@ -23,9 +23,9 @@ Dos líneas distintas, decidido el 2026-12-29: son dos servicios separados, no u
 
 1. [x] Página de Soluciones basadas en la Naturaleza (`soluciones-naturaleza.html`) y tarjeta en Servicios, con las tres capas (verde, azul, gris) y el alcance declarado.
    - Prueba: abrir la página, revisar los enlaces internos y la vista de celular.
-2. [ ] Página de Soluciones basadas en IA (`soluciones-ia.html`) y tarjeta en Servicios: machine learning, gemelos digitales y automatización.
+2. [x] Página de Soluciones basadas en IA (`soluciones-ia.html`) y tarjeta en Servicios: machine learning, gemelos digitales y automatización.
    - GEOIA se queda en I+D+I como el laboratorio; esta página es lo vendible que sale de ahí (decisión del 2026-12-29).
-   - Prueba: abrir la página y verificar que no promete capacidades que hoy no existen.
+   - Prueba: abrir la página y verificar que no promete capacidades que hoy no existen. Hecho: los estados se contrastaron con lo que ya declaran `catastro-arbolado.html` (el clasificador de especies y el algoritmo de inclinación siguen en ajuste) y la ficha de SITIC (lanzamiento próximo).
 3. [ ] Revisar la Estrategia de Ciudades Verdes, la Ley 21.600 (SBAP) y el Plan Nacional de Restauración de Paisajes 2021-2030, citados por la NDC, antes de afinar los argumentos de la página de SbN.
 
 Nota de alcance: Geopolis hace diagnóstico, cartografía y priorización. El diseño de obra,
