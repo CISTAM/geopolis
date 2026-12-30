@@ -4,6 +4,13 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.14.0] - 2026-12-29
+
+### Added
+
+- Nueva línea de servicio **Soluciones basadas en IA**, con página `/soluciones-ia` y tarjeta en Servicios. La página separa tres familias y declara el estado real de cada una: machine learning sobre imagen (en uso), gemelos digitales (en construcción, con SITIC, trazo y teledetección como piezas que todavía no están integradas) y automatización (en uso). Suma las cuatro reglas de trabajo (revisión profesional de toda salida de un modelo, stack abierto en lo que se entrega, método explicable y no confundir describir con predecir) y explica por qué se usa IA aunque ningún instrumento climático chileno la exija. GEOIA se mantiene en I+D+I como la línea de investigación de la que sale este servicio.
+- `/soluciones-ia` en el `sitemap.xml`.
+
 ## [0.13.0] - 2026-12-29
 
 ### Added
@@ -181,6 +188,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.14.0]: https://github.com/dannlebeau/geopolis/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/dannlebeau/geopolis/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/dannlebeau/geopolis/compare/v0.11.1...v0.12.0
 [0.11.1]: https://github.com/dannlebeau/geopolis/compare/v0.11.0...v0.11.1

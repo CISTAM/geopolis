@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soluciones basadas en IA para el territorio: machine learning sobre imagen, gemelos digitales y automatización de catastros y reportes, con stack abierto y revisión profesional.">
+    <link rel="canonical" href="https://www.geopolis.cl/soluciones-ia.html">
+    <title>Soluciones basadas en IA | Geopolis Consultores</title>
+
+    <link rel="icon" type="image/svg+xml" href="assests/logo-geopolis.svg">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1842499606253396"
+     crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --bg:#050d1a;--bg2:#080f1e;--bg3:#0d1a30;
+            --cyan:#56bf56;--cyan-dim:rgba(86,191,86,0.12);
+            --green:#00f593;--green-dim:rgba(0,245,147,0.12);
+            --purple:#a06bff;--purple-dim:rgba(160,107,255,0.12);
+            --amber:#ffb347;--amber-dim:rgba(255,179,71,0.12);
+            --text:#e8f0ff;--muted:#7a8fad;--border:rgba(86,191,86,0.12);--r:12px
+        }
+        body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.7}
+        a{color:var(--cyan)}
+        nav{position:sticky;top:0;z-index:100;background:rgba(5,13,26,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 2.5rem;display:flex;align-items:center;justify-content:space-between}
+        .nav-logo{display:inline-flex;align-items:center;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--text)}
+        .nav-logo span{color:var(--cyan)}
+        .back{font-size:.85rem;color:var(--muted);text-decoration:none}
+        .back:hover{color:var(--cyan)}
+
+        main{max-width:820px;margin:0 auto;padding:4rem 2rem 6rem}
+        .eyebrow{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);border:1px solid var(--border);border-radius:999px;padding:.4rem 1rem;margin-bottom:1.4rem}
+        h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.9rem,4vw,2.7rem);font-weight:700;margin-bottom:1.2rem;letter-spacing:-.02em;line-height:1.15}
+        h1 em{font-style:normal;color:var(--cyan)}
+        .lead{color:var(--muted);font-size:1.02rem;max-width:680px}
+        p{color:var(--muted);font-size:.95rem;margin-bottom:1.1rem;max-width:680px}
+        h2{font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:700;margin:3.2rem 0 1rem;color:var(--text)}
+        h3{font-family:'Space Grotesk',sans-serif;font-size:.98rem;font-weight:600;margin-bottom:.4rem;color:var(--text)}
+        strong{color:var(--text)}
+        section{margin-bottom:1rem}
+
+        /* ── Familias ── */
+        .fam{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem 1.6rem;margin-bottom:1rem}
+        .fam-hdr{display:flex;align-items:center;gap:.9rem;margin-bottom:.9rem;flex-wrap:wrap}
+        .fam-ico{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+        .fam h3{margin-bottom:0;font-size:1.05rem}
+        .fam p{font-size:.9rem;margin-bottom:.9rem}
+        .fam ul{padding-left:1.1rem}
+        .fam li{font-size:.86rem;color:var(--muted);margin-bottom:.5rem}
+        .fam.ml .fam-ico{background:var(--purple-dim);color:var(--purple)}
+        .fam.gd .fam-ico{background:var(--cyan-dim);color:var(--cyan)}
+        .fam.au .fam-ico{background:var(--amber-dim);color:var(--amber)}
+
+        .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:.25rem .6rem;border-radius:999px;white-space:nowrap}
+        .estado.uso{background:var(--green-dim);color:var(--green);border:1px solid rgba(0,245,147,.28)}
+        .estado.proto{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(255,179,71,.28)}
+        .estado.obra{background:var(--purple-dim);color:var(--purple);border:1px solid rgba(160,107,255,.28)}
+
+        .note-box{background:var(--bg3);border:1px dashed var(--border);border-radius:var(--r);padding:1.2rem 1.4rem;font-size:.83rem;color:var(--muted);line-height:1.7;margin:1.4rem 0}
+        .note-box strong{color:var(--cyan)}
+
+        /* ── Reglas ── */
+        .reglas{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.4rem}
+        .regla{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:1.2rem 1.3rem}
+        .regla h3{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.5rem;line-height:1.4}
+        .regla h3 i{color:var(--cyan);font-size:.85rem;padding-top:.22rem;flex-shrink:0}
+        .regla p{font-size:.84rem;margin-bottom:0}
+        @media(max-width:640px){.reglas{grid-template-columns:1fr}}
+
+        .cta-final{text-align:center;margin-top:4rem;padding:2.5rem;background:var(--bg3);border:1px solid var(--border);border-radius:16px}
+        .cta-final h2{margin-top:0}
+        .cta{display:inline-flex;align-items:center;gap:.6rem;background:linear-gradient(135deg,var(--cyan),#2e9a2e);color:#050d1a;padding:.85rem 1.8rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.9rem;margin-top:.6rem}
+
+        footer{border-top:1px solid var(--border);padding:2rem;text-align:center;color:var(--muted);font-size:.8rem;margin-top:2rem}
+        footer a{color:var(--muted);text-decoration:none;margin:0 .5rem}
+        footer a:hover{color:var(--cyan)}
+
+        @media(max-width:640px){main{padding:3rem 1.3rem 4rem}}
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="nav-logo">Geo<span>polis</span></a>
+    <a href="index.html#servicios" class="back"><i class="fas fa-arrow-left"></i> Volver a Servicios</a>
+</nav>
+
+<main>
+    <span class="eyebrow">Soluciones basadas en IA · Territorio</span>
+    <h1>Soluciones basadas en IA, <em>con el método a la vista</em></h1>
+    <p class="lead">
+        Usamos inteligencia artificial para que un diagnóstico territorial que antes costaba
+        semanas de terreno se pueda hacer en días, y para que se pueda repetir el año siguiente
+        con el mismo criterio. No reemplaza a quien interpreta el territorio: le quita de encima
+        el trabajo de contar, medir y ordenar.
+    </p>
+
+    <!-- ═══ LAS TRES FAMILIAS ═══ -->
+    <section id="familias">
+        <h2>Tres familias de solución</h2>
+        <p>Cada una con el estado real en que está hoy, porque no todas están al mismo nivel.</p>
+
+        <div class="fam ml">
+            <div class="fam-hdr">
+                <div class="fam-ico"><i class="fas fa-brain"></i></div>
+                <h3>Machine learning sobre imagen</h3>
+                <span class="estado uso">En uso</span>
+            </div>
+            <p>
+                Modelos que leen una fotografía, una imagen satelital o un vuelo de dron y
+                devuelven una medición. Es lo más maduro de los tres.
+            </p>
+            <ul>
+                <li><strong>Arbolado:</strong> altura, diámetro a la altura del pecho e inclinación de tronco estimados desde una fotografía con tarjeta de referencia. El clasificador de especies y el algoritmo de inclinación siguen en ajuste.</li>
+                <li><strong>Satelital:</strong> superficie de agua, área quemada, crecimiento urbano, cobertura de nieve y floración, con el modelo abierto Clay.</li>
+                <li><strong>Cobertura vegetal:</strong> segmentación de copas y superficie permeable para dimensionar el déficit de una comuna.</li>
+            </ul>
+        </div>
+
+        <div class="fam gd">
+            <div class="fam-hdr">
+                <div class="fam-ico"><i class="fas fa-cubes"></i></div>
+                <h3>Gemelos digitales</h3>
+                <span class="estado obra">En construcción</span>
+            </div>
+            <p>
+                Una réplica digital del territorio que se mantiene al día: no es una maqueta 3D,
+                es una base de datos espacial viva, con entradas desde terreno y desde satélite,
+                a la que se le pueden hacer preguntas.
+            </p>
+            <ul>
+                <li><strong>La base:</strong> nuestro geoportal SITIC, con PostGIS y el análisis espacial corriendo en el servidor, no en el navegador.</li>
+                <li><strong>La entrada desde terreno:</strong> trazo, nuestra app de captura, que funciona sin señal y sincroniza después.</li>
+                <li><strong>La entrada desde el aire:</strong> teledetección y vuelos de dron para actualizar lo que cambia.</li>
+            </ul>
+            <div class="note-box" style="margin-bottom:0">
+                <strong>Dónde está hoy:</strong> las tres piezas existen por separado y trazo ya
+                está publicado. El geoportal todavía no está en línea y la sincronización entre
+                ambos está en desarrollo. Lo ofrecemos como proyecto a construir con el cliente,
+                no como un producto que se enciende.
+            </div>
+        </div>
+
+        <div class="fam au">
+            <div class="fam-hdr">
+                <div class="fam-ico"><i class="fas fa-gears"></i></div>
+                <h3>Automatización</h3>
+                <span class="estado uso">En uso</span>
+            </div>
+            <p>
+                Lo menos vistoso y lo que más tiempo ahorra: que la preparación de datos, los
+                catastros y los reportes dejen de hacerse a mano cada vez.
+            </p>
+            <ul>
+                <li><strong>Preparación de datos:</strong> con nuestro complemento Territorio Nomade, armar la base de una comuna pasa de unas nueve horas a unos veinticinco minutos.</li>
+                <li><strong>Catastros:</strong> captura en terreno, ficha georreferenciada y exportación, sin pasar por planilla intermedia.</li>
+                <li><strong>Reportes periódicos:</strong> los mismos indicadores recalculados en cada actualización, para comparar contra la línea base.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ═══ CÓMO TRABAJAMOS ═══ -->
+    <section id="reglas">
+        <h2>Cómo trabajamos con esto</h2>
+        <p>
+            La IA aplicada al territorio se presta para prometer de más. Estas son las cuatro
+            reglas con las que tomamos un encargo.
+        </p>
+
+        <div class="reglas">
+            <div class="regla">
+                <h3><i class="fas fa-user-check"></i> Siempre hay revisión profesional</h3>
+                <p>Ninguna salida de un modelo se entrega sin que un geógrafo la revise. La IA propone una medición; la validación es nuestra y la firmamos.</p>
+            </div>
+            <div class="regla">
+                <h3><i class="fas fa-lock-open"></i> Stack abierto en lo que se entrega</h3>
+                <p>Lo que queda en manos del cliente corre sobre herramientas abiertas. Las plataformas propietarias las usamos para investigar, no para amarrar un entregable a una licencia.</p>
+            </div>
+            <div class="regla">
+                <h3><i class="fas fa-eye"></i> Método explicable</h3>
+                <p>Decimos qué modelo se usó, con qué datos y con qué margen de error. Si no podemos explicar cómo llegó a un resultado, no lo entregamos como resultado.</p>
+            </div>
+            <div class="regla">
+                <h3><i class="fas fa-circle-half-stroke"></i> Describir no es predecir</h3>
+                <p>Medir lo que hay y detectar lo que cambió es una cosa; anticipar lo que va a pasar es otra, y exige datos y validación que no siempre existen. No las mezclamos en la propuesta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ POR QUÉ ═══ -->
+    <section id="por-que">
+        <h2>Por qué usar IA si ninguna norma la exige</h2>
+        <p>
+            Conviene decirlo derecho: los instrumentos de cambio climático chilenos no piden
+            inteligencia artificial. Ni la Contribución Determinada a Nivel Nacional que Chile
+            presentó en 2025, ni la Guía Metodológica del Ministerio del Medio Ambiente para los
+            Planes de Acción Comunal de Cambio Climático, la nombran una sola vez. Nadie va a
+            rechazar un plan comunal por no llevarla.
+        </p>
+        <p>
+            La razón para usarla es otra, y es de costo: un municipio que hoy no puede pagar el
+            terreno de un diagnóstico completo sí puede pagar uno apoyado en imagen procesada,
+            y además puede repetirlo en dos años con el mismo criterio para saber si lo que hizo
+            sirvió. La IA no es el argumento técnico de la propuesta. Es lo que hace que la
+            propuesta quepa en el presupuesto.
+        </p>
+    </section>
+
+    <!-- ═══ RELACIONADO ═══ -->
+    <section id="relacionado">
+        <h2>De dónde sale esto</h2>
+        <p>
+            La investigación vive en <a href="geoia.html">GEOIA</a>, nuestra línea de
+            reconocimiento satelital, donde publicamos los ejemplos con su código. Esta página
+            es lo que de ahí ya se puede contratar. Las aplicaciones concretas están en el
+            <a href="catastro-arbolado.html">catastro de arbolado urbano</a> y en las
+            <a href="soluciones-naturaleza.html">soluciones basadas en la naturaleza</a>, donde
+            la IA es la que produce la evidencia para decidir dónde intervenir.
+        </p>
+    </section>
+
+    <div class="cta-final">
+        <h2>¿Tienes un diagnóstico que no cabe en el presupuesto?</h2>
+        <p style="margin:0 auto 1rem;max-width:520px">Conversemos sobre qué parte de ese levantamiento se puede resolver con imagen procesada y cuál necesita terreno sí o sí.</p>
+        <a href="index.html#contacto" class="cta"><i class="fas fa-paper-plane"></i> Conversemos</a>
+    </div>
+</main>
+
+<footer>
+    <a href="index.html">Inicio</a> · <a href="acerca-de.html">Acerca de</a> · <a href="privacidad.html">Privacidad</a>
+    <p style="margin-top:.8rem">© 2026 Geopolis Consultores</p>
+</footer>
+
+<script src="/assests/js/proteccion.js"></script>
+</body>
+</html>
