@@ -170,19 +170,12 @@
         /* ── NOSOTROS ── */
         #nosotros{background:var(--bg2);position:relative;overflow:hidden}
         #nosotros::after{content:'GEOPOLIS';position:absolute;right:-3rem;top:50%;transform:translateY(-50%);font-family:'Space Grotesk',sans-serif;font-size:13rem;font-weight:800;color:rgba(255,255,255,.018);user-select:none;white-space:nowrap;pointer-events:none}
-        .nos-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
-        .nos-feats{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+        .nos-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
         .nos-feat{display:flex;align-items:flex-start;gap:1rem;padding:1rem 1.1rem;background:var(--bg3);border-radius:var(--r);border:1px solid var(--border);transition:border-color .3s}
         .nos-feat:hover{border-color:rgba(86,191,86,.3)}
         .feat-ico{width:40px;height:40px;border-radius:8px;background:var(--cyan-dim);display:flex;align-items:center;justify-content:center;color:var(--cyan);flex-shrink:0;font-size:.9rem}
         .feat-txt h4{font-family:'Space Grotesk',sans-serif;font-size:.88rem;font-weight:600;margin-bottom:.2rem}
         .feat-txt p{font-size:.8rem;color:var(--muted)}
-        .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-        .stat-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:2rem;text-align:center;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
-        .stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--purple))}
-        .stat-card:hover{transform:translateY(-4px);border-color:rgba(86,191,86,.28)}
-        .stat-num{font-family:'Space Grotesk',sans-serif;font-size:2.8rem;font-weight:700;color:var(--cyan);line-height:1}
-        .stat-lbl{font-size:.78rem;color:var(--muted);margin-top:.5rem;line-height:1.4}
 
         /* ── SERVICIOS ── */
         #servicios{background:var(--bg)}
@@ -315,10 +308,13 @@
 
         /* ── FOOTER ── */
         footer{background:#030810;border-top:1px solid var(--border);padding:3.5rem 2.5rem 2rem}
-        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:3rem}
+        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:3rem}
         .f-brand p{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:1rem}
         .f-brand p span{color:var(--cyan)}
-        .f-desc{font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.5rem}
+        .f-desc{font-size:.83rem;color:var(--muted);line-height:1.7}
+        .f-brand .f-dato{font-family:'Inter',sans-serif;font-size:.83rem;font-weight:400;color:var(--muted);margin-bottom:1.5rem}
+        .f-dato a{color:var(--muted);text-decoration:none;transition:color .3s}
+        .f-dato a:hover{color:var(--cyan)}
         .f-social{display:flex;gap:.7rem}
         .f-social a{width:35px;height:35px;border-radius:8px;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;font-size:.82rem;transition:all .3s}
         .f-social a:hover{background:var(--cyan-dim);border-color:rgba(86,191,86,.4);color:var(--cyan)}
@@ -335,7 +331,8 @@
         @media(max-width:1200px){.nav-links{gap:1.3rem}.nav-links a{font-size:.84rem}}
         @media(max-width:900px){
             .nav-links{display:none}.nav-toggle{display:block}
-            .nos-grid,.plat-grid,.contact-grid{grid-template-columns:1fr}
+            .plat-grid,.contact-grid{grid-template-columns:1fr}
+            .nos-feats{grid-template-columns:1fr}
             .srv-hdr{grid-template-columns:1fr}
             .srv-grid,.srv-grid-4{grid-template-columns:1fr 1fr}
             .team-grid{grid-template-columns:1fr 1fr}
@@ -357,9 +354,6 @@
             .hero-ctas{flex-direction:column;align-items:stretch}
             .hero-ctas a{justify-content:center}
             section{padding:3.6rem 1.2rem}
-            .stats-grid{grid-template-columns:1fr 1fr;gap:.9rem}
-            .stat-card{padding:1.4rem}
-            .stat-num{font-size:2.1rem}
             .srv-card,.team-card{padding:1.5rem}
             .c-form{padding:1.6rem}
             .stitle{font-size:clamp(1.6rem,7vw,2.1rem)}
@@ -439,18 +433,20 @@
 ════════════════════════════════════════ -->
 <section id="nosotros">
     <div class="container">
-        <div class="nos-grid">
+        <div class="srv-hdr">
             <div class="reveal">
                 <div class="stag">Quiénes somos</div>
                 <h2 class="stitle">Geografía con<br><em>visión normativa</em></h2>
-                <p class="sdesc">
-                    Combinamos formación geográfica con conocimiento profundo de la normativa
-                    territorial chilena. Apoyamos a municipios, gobiernos regionales y privados
-                    en la formulación de instrumentos de planificación, gestión del riesgo y
-                    estudios ambientales exigidos por la legislación vigente, articulando SIG
-                    y tecnología en cada etapa del proceso.
-                </p>
-                <div class="nos-feats">
+            </div>
+            <p class="sdesc reveal d1">
+                Combinamos formación geográfica con conocimiento profundo de la normativa
+                territorial chilena. Apoyamos a municipios, gobiernos regionales y privados
+                en la formulación de instrumentos de planificación, gestión del riesgo y
+                estudios ambientales exigidos por la legislación vigente, articulando SIG
+                y tecnología en cada etapa del proceso.
+            </p>
+        </div>
+        <div class="nos-feats">
                     <div class="nos-feat reveal d1">
                         <div class="feat-ico"><i class="fas fa-gavel"></i></div>
                         <div class="feat-txt">
@@ -472,22 +468,6 @@
                             <p>Equipo con expertise en geografía, análisis ambiental y plataformas digitales territoriales para una solución completa.</p>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="stats-grid reveal d2">
-                <div class="stat-card">
-                    <div class="stat-num" data-target="20" data-suffix="+">0</div>
-                    <div class="stat-lbl">Años de experiencia<br>acumulada</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-num" data-target="6" data-suffix="+">0</div>
-                    <div class="stat-lbl">Regiones donde<br>hemos operado</div>
-                </div>
-                <div class="stat-card" style="grid-column:1/-1">
-                    <div class="stat-num" data-target="3" data-suffix="">0</div>
-                    <div class="stat-lbl">Socios geógrafos<br>que firman los estudios</div>
-                </div>
-            </div>
         </div>
     </div>
 </section>
@@ -1050,6 +1030,7 @@
                 Dos líneas de trabajo: consultoría territorial y ambiental, hecha por
                 geógrafos, y tecnología propia para analizar el territorio.
             </p>
+            <p class="f-dato"><a href="mailto:contacto@geopolis.cl">contacto@geopolis.cl</a> · Chile</p>
             <div class="f-social">
                 <a href="https://www.linkedin.com/company/geopolis-consultores" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
                 <a href="https://github.com/geopolis-labs" target="_blank" rel="noopener" aria-label="Geopolis en GitHub"><i class="fab fa-github"></i></a>
@@ -1059,10 +1040,9 @@
             <h4>Consultoría</h4>
             <ul>
                 <li><a href="consultoria.html">Consultoría territorial</a></li>
-                <li><a href="#servicios">SIG & Cartografía</a></li>
-                <li><a href="#servicios">Teledetección</a></li>
-                <li><a href="#servicios">Planificación</a></li>
-                <li><a href="#servicios">Análisis Espacial</a></li>
+                <li><a href="formulacion-proyectos.html">Formulación de proyectos</a></li>
+                <li><a href="soluciones-naturaleza.html">Soluciones basadas en la Naturaleza</a></li>
+                <li><a href="catastro-arbolado.html">Catastro de arbolado</a></li>
                 <li><a href="voluntariado.html">Voluntariado para comunas</a></li>
             </ul>
         </div>
@@ -1084,20 +1064,9 @@
             <h4>Empresa</h4>
             <ul>
                 <li><a href="#nosotros">Quiénes somos</a></li>
-                <li><a href="acerca-de.html">Acerca de</a></li>
                 <li><a href="#equipo">Equipo</a></li>
-                <li><a href="#plataforma">Visualizador</a></li>
                 <li><a href="#idi">I+D+I</a></li>
                 <li><a href="#cumplimiento">Cumplimiento</a></li>
-        <li><a href="voluntariado.html">Voluntariado</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </div>
-        <div class="f-col">
-            <h4>Contacto</h4>
-            <ul>
-                <li><a href="mailto:contacto@geopolis.cl">contacto@geopolis.cl</a></li>
-                <li>Chile</li>
             </ul>
         </div>
     </div>
@@ -1292,24 +1261,6 @@ const revealObs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
 }, { threshold: .1 });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
-
-/* ── COUNTER ANIMATION ── */
-const counterObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-        if (!e.isIntersecting || e.target.dataset.done) return;
-        e.target.dataset.done = '1';
-        const target = +e.target.dataset.target;
-        const suffix = e.target.dataset.suffix || '';
-        const dur = 1400, step = target / (dur / 16);
-        let cur = 0;
-        const t = setInterval(() => {
-            cur = Math.min(cur + step, target);
-            e.target.textContent = Math.floor(cur) + suffix;
-            if (cur >= target) clearInterval(t);
-        }, 16);
-    });
-}, { threshold: .5 });
-document.querySelectorAll('[data-target]').forEach(el => counterObs.observe(el));
 
 /* ── FORMULARIO DE CONTACTO ── */
 const contactForm = document.getElementById('contactForm');
