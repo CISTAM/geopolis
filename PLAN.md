@@ -93,8 +93,24 @@ emitir factura: es una línea por página.
    sociedad. `privacidad.html`: la Ltda. sigue siendo la responsable de los datos del sitio,
    incluidas las consultas por productos, y si una consulta se deriva a otra sociedad se avisa.
    - Prueba: `curl` de ambas y leer el texto servido.
-4. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
+4. [x] Separar las dos líneas donde el sitio todavía las mezclaba: columnas del pie (Consultoría
+   y Tecnología, antes una sola lista), bajada del hero, bajada de la marca en el pie, y el
+   selector "Tipo de servicio" del formulario, agrupado en dos `optgroup`. Fuera las cifras de
+   relleno del hero ("6+ Especialidades", "100% Dedicación") y el contador de "Áreas de
+   especialización". El pie suma "Desarrollada por Dann LeBeau".
+   - Prueba: pie renderizado aparte en Chrome (las secciones aparecen con scroll, así que la
+     captura de la página entera sale en blanco): cinco columnas, las dos líneas separadas.
+     Bloque de cifras renderizado aparte: tres tarjetas, la de socios cruzando el ancho.
+5. [x] SITIC pasa a **pilotaje institucional** en los tres lugares donde aparecía como producto
+   con lanzamiento próximo: la tarjeta de plataformas, la insignia de su sección y el pie del
+   mockup. No se tocó su ficha de `_licencias/`, que sigue oculta.
+6. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
    abogado la redacción de términos y privacidad junto con `terminos-licencia.html`.
+
+Decisiones del usuario (31 de diciembre de 2026): la autoría de la línea de tecnología va como
+**"Desarrollada por Dann LeBeau"**; la SpA no se nombra todavía; el sitio se deja listo para
+publicar, pero **no se publica ahora**; y el rediseño grande (menú nuevo, `/productos`, planes y
+precios por producto, SEO y schema) queda fuera de este cambio.
 
 ## Pendiente del sitio (de antes, sigue abierto)
 

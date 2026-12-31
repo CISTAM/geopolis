@@ -302,7 +302,7 @@
 
         /* ── FOOTER ── */
         footer{background:#030810;border-top:1px solid var(--border);padding:3.5rem 2.5rem 2rem}
-        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:3rem}
         .f-brand p{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:1rem}
         .f-brand p span{color:var(--cyan)}
         .f-desc{font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.5rem}
@@ -405,9 +405,9 @@
             <span class="gradient">en decisiones territoriales</span>
         </h1>
         <p class="hero-sub">
-            Somos un equipo de geógrafos especializados en SIG, estudios ambientales,
-            teledetección y desarrollo de plataformas geoespaciales web para apoyar
-            la gestión del territorio en Chile.
+            Somos un equipo de geógrafos. Hacemos <strong>consultoría</strong> territorial y
+            ambiental, y construimos la <strong>tecnología</strong> con que se analiza el
+            territorio. Dos líneas, que se contratan por separado.
         </p>
         <div class="hero-ctas">
             <a href="#servicios" class="btn-fill">
@@ -419,8 +419,6 @@
         </div>
         <div class="hero-bottom">
             <div><div class="h-stat-num">3</div><div class="h-stat-lbl">Profesionales</div></div>
-            <div><div class="h-stat-num">6+</div><div class="h-stat-lbl">Especialidades</div></div>
-            <div><div class="h-stat-num">100%</div><div class="h-stat-lbl">Dedicación</div></div>
         </div>
     </div>
     <div class="scroll-hint show">
@@ -474,14 +472,10 @@
                     <div class="stat-lbl">Años de experiencia<br>acumulada</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-num" data-target="6" data-suffix="">0</div>
-                    <div class="stat-lbl">Áreas de<br>especialización</div>
-                </div>
-                <div class="stat-card">
                     <div class="stat-num" data-target="6" data-suffix="+">0</div>
                     <div class="stat-lbl">Regiones donde<br>hemos operado</div>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card" style="grid-column:1/-1">
                     <div class="stat-num" data-target="3" data-suffix="">0</div>
                     <div class="stat-lbl">Socios geógrafos<br>que firman los estudios</div>
                 </div>
@@ -647,6 +641,7 @@
             <!-- Plataforma Geoespacial Web (SITIC) -->
             <div class="srv-card c-cyan reveal d7">
                 <div class="srv-ico cyan"><i class="fas fa-map-location-dot"></i></div>
+                <div class="law-ref">Pilotaje institucional</div>
                 <h3>Plataforma Geoespacial Web · SITIC</h3>
                 <p>Nuestro geoportal propio para explorar, analizar y compartir capas geográficas en línea. Desarrollo a medida de plataformas SIG web para instituciones y proyectos.</p>
                 <div class="tags">
@@ -701,14 +696,14 @@
                 <div class="stag">Nuestro geoportal</div>
                 <div class="plat-badge">
                     <i class="fas fa-circle" style="font-size:.45rem;animation:pulseDot 2s infinite"></i>
-                    Lanzamiento próximo
+                    Pilotaje institucional
                 </div>
                 <h2 class="stitle"><em>SITIC</em><br>El geoportal de Geopolis</h2>
                 <p class="sdesc">
                     SITIC (Sistema de Información Territorial e Inteligencia de Captura) es nuestra
-                    plataforma web de captura, análisis y visualización de datos geográficos, en
-                    desarrollo activo. Una herramienta para explorar, analizar y compartir datos
-                    territoriales de forma intuitiva, colaborativa y abierta.
+                    plataforma web de captura, análisis y visualización de datos geográficos. Hoy
+                    está en <strong>pilotaje con instituciones</strong>: se trabaja caso a caso,
+                    con una institución a la vez, y todavía no se ofrece como licencia.
                 </p>
                 <div class="plat-feats">
                     <div class="plat-feat"><i class="fas fa-check-circle ok"></i><span>Capas vectoriales y raster en tiempo real</span></div>
@@ -742,7 +737,7 @@
                             <div class="cs-box">
                                 <span class="cs-icon">🌍</span>
                                 <h3>SITIC</h3>
-                                <p>En desarrollo · Lanzamiento próximo · Geopolis 2026</p>
+                                <p>Pilotaje institucional · Geopolis 2026</p>
                             </div>
                         </div>
                     </div>
@@ -1006,21 +1001,26 @@
                     <label>Tipo de servicio</label>
                     <select name="servicio">
                         <option value="">Selecciona un servicio...</option>
-                        <option>PACCC · Plan de Acción Climática Comunal</option>
-                        <option>PRRD · Reducción del Riesgo de Desastres</option>
-                        <option>PCE · Plan Comunal de Emergencias</option>
-                        <option>Ordenamiento territorial</option>
-                        <option>Estudio de Impacto Ambiental (DIA/EIA)</option>
-                        <option>Formulación de proyectos</option>
-                        <option>Soluciones basadas en la Naturaleza</option>
-                        <option>Catastro de arbolado urbano</option>
-                        <option>SIG & Cartografía Digital</option>
-                        <option>Teledetección & Drones</option>
-                        <option>Soluciones basadas en IA</option>
-                        <option>Plataforma geoespacial web</option>
-                        <option>Academia: cursos e-learning</option>
-                        <option>API de Mapas</option>
-                        <option>SIG Corporativo</option>
+                        <optgroup label="Consultoría">
+                            <option>PACCC · Plan de Acción Climática Comunal</option>
+                            <option>PRRD · Reducción del Riesgo de Desastres</option>
+                            <option>PCE · Plan Comunal de Emergencias</option>
+                            <option>Ordenamiento territorial</option>
+                            <option>Estudio de Impacto Ambiental (DIA/EIA)</option>
+                            <option>Formulación de proyectos</option>
+                            <option>Soluciones basadas en la Naturaleza</option>
+                            <option>Catastro de arbolado urbano</option>
+                            <option>SIG & Cartografía Digital</option>
+                            <option>Teledetección & Drones</option>
+                        </optgroup>
+                        <optgroup label="Tecnología">
+                            <option>Territorio Nomade</option>
+                            <option>Soluciones basadas en IA</option>
+                            <option>Plataforma geoespacial web · SITIC</option>
+                            <option>Academia: cursos e-learning</option>
+                            <option>API de Mapas</option>
+                            <option>SIG Corporativo</option>
+                        </optgroup>
                         <option>Otro / Consulta general</option>
                     </select>
                 </div>
@@ -1047,10 +1047,10 @@
 <footer>
     <div class="footer-top">
         <div class="f-brand">
-            <p>Geo<span>polis</span> Consultores</p>
+            <p>Geo<span>polis</span></p>
             <p class="f-desc">
-                Consultoría geoespacial, estudios ambientales y tecnología
-                territorial para Chile y Latinoamérica.
+                Dos líneas de trabajo: consultoría territorial y ambiental, hecha por
+                geógrafos, y tecnología propia para analizar el territorio.
             </p>
             <div class="f-social">
                 <a href="https://www.linkedin.com/company/geopolis-consultores" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
@@ -1060,19 +1060,27 @@
             </div>
         </div>
         <div class="f-col">
-            <h4>Servicios</h4>
+            <h4>Consultoría</h4>
             <ul>
                 <li><a href="consultoria.html">Consultoría territorial</a></li>
                 <li><a href="#servicios">SIG & Cartografía</a></li>
                 <li><a href="#servicios">Estudios DIA/EIA</a></li>
                 <li><a href="#servicios">Teledetección</a></li>
                 <li><a href="#servicios">Planificación</a></li>
-                <li><a href="#servicios">Plataformas Web</a></li>
                 <li><a href="#servicios">Análisis Espacial</a></li>
+                <li><a href="voluntariado.html">Voluntariado para comunas</a></li>
+            </ul>
+        </div>
+        <div class="f-col">
+            <h4>Tecnología</h4>
+            <ul>
+                <li><a href="territorio-nomade.html">Territorio Nomade</a></li>
+                <li><a href="atalaya.html">Atalaya</a></li>
+                <li><a href="trazo.html">trazo</a></li>
+                <li><a href="#plataforma">SITIC</a></li>
                 <li><a href="academia.html">Academia</a></li>
                 <li><a href="api-mapas.html">API de Mapas</a></li>
                 <li><a href="sig-corporativo.html">SIG Corporativo</a></li>
-                <li><a href="voluntariado.html">Voluntariado para comunas</a></li>
             </ul>
         </div>
         <div class="f-col">
@@ -1109,7 +1117,7 @@
             <strong>Consultoría</strong> · Sociedad de Profesionales Geopolis Consultores Limitada,
             <span class="rut">RUT 78.307.503-2</span><br>
             <strong>Tecnología</strong> · productos, plataformas y formación, que se contratan y se
-            facturan por separado
+            facturan por separado · Desarrollada por Dann LeBeau
         </span>
     </div>
 </footer>
