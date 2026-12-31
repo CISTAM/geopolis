@@ -203,11 +203,17 @@
         .srv-ico.green{background:var(--green-dim);color:var(--green)}
         .srv-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin-bottom:.75rem;position:relative;z-index:1}
         .srv-card p{font-size:.84rem;color:var(--muted);line-height:1.72;position:relative;z-index:1}
+        .plug-list{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-direction:column;gap:.8rem;position:relative;z-index:1}
+        .plug-list li{font-size:.84rem;color:var(--muted);line-height:1.66}
+        .plug-list b{color:var(--text);font-weight:600}
+        .plug-list .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--muted);margin-left:.5rem;letter-spacing:.03em}
+        .plug-list .estado.ok{color:var(--green)}
         .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1.1rem;position:relative;z-index:1}
         .tag{font-size:.7rem;padding:.18rem .55rem;border-radius:50px;border:1px solid var(--border);color:var(--muted);font-family:'JetBrains Mono',monospace}
         .srv-more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.1rem;font-size:.8rem;font-weight:600;color:var(--cyan);text-decoration:none;position:relative;z-index:1}
         .srv-more i{font-size:.72rem;transition:transform .25s}
         .srv-grid-4{grid-template-columns:repeat(4,1fr)}
+        .srv-wide{grid-column:span 2}
         .srv-sub{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600;color:var(--text);margin:3.5rem 0 1.4rem}
         .srv-more:hover i{transform:translateX(3px)}
         .srv-ico.logo{background:none;padding:0}
@@ -327,6 +333,7 @@
         }
         @media(max-width:580px){
             .srv-grid,.srv-grid-4,.team-grid{grid-template-columns:1fr}
+            .srv-wide{grid-column:auto}
             .form-row{grid-template-columns:1fr}
             .footer-top{grid-template-columns:1fr}
             .footer-bot{flex-direction:column;gap:.4rem;text-align:center}
@@ -735,38 +742,37 @@
         </div>
         <div class="srv-grid">
 
-            <!-- Territorio Nomade -->
-            <div class="srv-card c-green reveal">
-                <div class="srv-ico logo claro"><img src="assests/nomade/nomade-logo.svg" width="50" height="50" alt="Logo de Nomade"></div>
-                <div class="law-ref green">Disponible · plugin para QGIS</div>
-                <h3>Territorio Nomade</h3>
-                <p>Tu comuna, provincia o región recortada, al día y lista para analizar en QGIS, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla, con planes para profesionales, municipios e instituciones.</p>
+            <!-- Plugins para QGIS -->
+            <div class="srv-card c-green reveal srv-wide">
+                <div class="srv-ico green"><i class="fas fa-puzzle-piece"></i></div>
+                <div class="law-ref green">Código abierto · plugins para QGIS</div>
+                <h3>Plugins para QGIS</h3>
+                <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo. Los dos primeros están publicados en el repositorio oficial.</p>
+                <ul class="plug-list">
+                    <li>
+                        <b>Territorio Nomade</b><span class="estado ok">disponible</span><br>
+                        Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla.
+                    </li>
+                    <li>
+                        <b>Atalaya</b><span class="estado">en prueba</span><br>
+                        Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando.
+                    </li>
+                    <li>
+                        <b>Econometría</b><span class="estado">en desarrollo</span><br>
+                        Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo.
+                    </li>
+                </ul>
                 <div class="tags">
-                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Censo 2024</span><span class="tag">Geoanálisis</span>
+                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Censo 2024</span><span class="tag">Riesgo</span><span class="tag">Accesibilidad</span>
                 </div>
                 <div class="srv-links">
                     <a class="srv-more" href="territorio-nomade">Conocer Territorio Nomade <i class="fas fa-arrow-right"></i></a>
-                    <a class="srv-more ext" href="https://plugins.qgis.org/plugins/Nomade/" target="_blank" rel="noopener">plugins.qgis.org <i class="fas fa-arrow-up-right-from-square"></i></a>
-                </div>
-            </div>
-
-            <!-- Atalaya -->
-            <div class="srv-card c-orange reveal d1">
-                <div class="srv-ico logo"><img src="assests/atalaya/atalaya-logo.svg" width="50" height="50" alt="Logo de Atalaya"></div>
-                <div class="law-ref orange">En prueba · plugin para QGIS</div>
-                <h3>Atalaya</h3>
-                <p>Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna de Chile: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando. Entrega una ficha en lenguaje simple y un mapa listo para imprimir.</p>
-                <div class="tags">
-                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Riesgo</span><span class="tag">Censo 2024</span>
-                </div>
-                <div class="srv-links">
                     <a class="srv-more" href="atalaya">Conocer Atalaya <i class="fas fa-arrow-right"></i></a>
-                    <a class="srv-more ext" href="https://plugins.qgis.org/plugins/Atalaya/" target="_blank" rel="noopener">plugins.qgis.org <i class="fas fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
             <!-- GEOIA -->
-            <div class="srv-card c-purple reveal d2">
+            <div class="srv-card c-purple reveal d1">
                 <div class="srv-ico purple"><i class="fas fa-satellite"></i></div>
                 <div class="law-ref purple">En exploración</div>
                 <h3>GEOIA</h3>
@@ -778,7 +784,7 @@
             </div>
 
             <!-- trazo -->
-            <div class="srv-card c-green reveal d3">
+            <div class="srv-card c-green reveal d2">
                 <div class="srv-ico logo"><img src="assests/trazo/trazo-icono.svg" width="50" height="50" alt="Ícono de trazo" style="border-radius:12px"></div>
                 <div class="law-ref green">En prueba · app de terreno</div>
                 <h3>trazo</h3>
@@ -789,6 +795,17 @@
                 <div class="srv-links">
                     <a class="srv-more" href="trazo">Conocer trazo <i class="fas fa-arrow-right"></i></a>
                     <a class="srv-more ext" href="https://trazo.geopolis.cl" target="_blank" rel="noopener">trazo.geopolis.cl <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+            <!-- Camille -->
+            <div class="srv-card c-purple reveal d3">
+                <div class="srv-ico purple"><i class="fas fa-compass"></i></div>
+                <div class="law-ref purple">En desarrollo · prototipo</div>
+                <h3>Camille · inteligencia territorial</h3>
+                <p>Compara lo que una comuna declara en su PLADECO con lo que de verdad postuló al Sistema Nacional de Inversiones, y deja a la vista la brecha: qué iniciativas están detenidas, desde cuándo y qué les falta para avanzar. Piloto en Quinta Normal.</p>
+                <div class="tags">
+                    <span class="tag">IA</span><span class="tag">Inversión pública</span><span class="tag">PLADECO</span><span class="tag">SNI</span>
                 </div>
             </div>
 
