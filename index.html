@@ -377,6 +377,7 @@
     </a>
     <ul class="nav-links" id="navLinks">
         <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="consultoria.html">Consultoría</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#plataforma">Plataforma</a></li>
         <li><a href="#idi">I+D+I</a></li>
@@ -481,8 +482,8 @@
                     <div class="stat-lbl">Regiones donde<br>hemos operado</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-num" data-target="100" data-suffix="%">0</div>
-                    <div class="stat-lbl">Comprometidos<br>con el territorio</div>
+                    <div class="stat-num" data-target="3" data-suffix="">0</div>
+                    <div class="stat-lbl">Socios geógrafos<br>que firman los estudios</div>
                 </div>
             </div>
         </div>
@@ -498,6 +499,16 @@
             <div class="reveal">
                 <div class="stag">Lo que hacemos</div>
                 <h2 class="stitle">Servicios<br><em>especializados</em></h2>
+            </div>
+            <div class="reveal d1">
+                <p class="sdesc" style="margin-bottom:1rem">
+                    Dos cosas distintas, y conviene no confundirlas. Abajo están los
+                    <strong>servicios profesionales</strong>: estudios e instrumentos que prestan
+                    personalmente los socios geógrafos. Más abajo, las
+                    <strong>plataformas y la formación</strong>, que son productos con su propia
+                    contratación.
+                </p>
+                <a href="consultoria.html" class="srv-more">Ver la línea de consultoría <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
         <div class="srv-grid">
@@ -626,6 +637,11 @@
         </div>
 
         <h3 class="srv-sub reveal">Plataformas y formación</h3>
+        <p class="sdesc reveal" style="font-size:.9rem;max-width:720px;margin:-.7rem 0 1.5rem">
+            Productos y plataformas, no estudios: se contratan y se facturan por separado de los
+            servicios profesionales de arriba. Las que todavía están en desarrollo lo dicen en su
+            propia ficha.
+        </p>
         <div class="srv-grid srv-grid-4">
 
             <!-- Plataforma Geoespacial Web (SITIC) -->
@@ -975,15 +991,34 @@
                     </div>
                 </div>
                 <div class="form-g">
+                    <label>Motivo</label>
+                    <select name="motivo" required>
+                        <option value="">¿De qué se trata?</option>
+                        <option>Consultoría: un estudio o un instrumento de planificación</option>
+                        <option>Plataformas y tecnología</option>
+                        <option>Soporte de un servicio ya contratado</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-g">
                     <label>Tipo de servicio</label>
                     <select name="servicio">
                         <option value="">Selecciona un servicio...</option>
-                        <option>SIG & Cartografía Digital</option>
+                        <option>PACCC · Plan de Acción Climática Comunal</option>
+                        <option>PRRD · Reducción del Riesgo de Desastres</option>
+                        <option>PCE · Plan Comunal de Emergencias</option>
+                        <option>Ordenamiento territorial</option>
                         <option>Estudio de Impacto Ambiental (DIA/EIA)</option>
+                        <option>Formulación de proyectos</option>
+                        <option>Soluciones basadas en la Naturaleza</option>
+                        <option>Catastro de arbolado urbano</option>
+                        <option>SIG & Cartografía Digital</option>
                         <option>Teledetección & Drones</option>
-                        <option>Planificación Territorial</option>
-                        <option>Plataforma Geoespacial Web</option>
-                        <option>Análisis y Modelamiento de Datos</option>
+                        <option>Soluciones basadas en IA</option>
+                        <option>Plataforma geoespacial web</option>
+                        <option>Academia: cursos e-learning</option>
+                        <option>API de Mapas</option>
+                        <option>SIG Corporativo</option>
                         <option>Otro / Consulta general</option>
                     </select>
                 </div>
@@ -995,6 +1030,10 @@
                     <i class="fas fa-paper-plane"></i><span>Enviar consulta</span>
                 </button>
                 <p id="formStatus" style="margin-top:.9rem;font-size:.85rem;text-align:center"></p>
+                <p style="margin-top:.6rem;font-size:.76rem;color:var(--muted);text-align:center;line-height:1.6">
+                    Usamos estos datos solo para responderte. Los procesa Formspree.
+                    Ver la <a href="privacidad.html" style="color:var(--muted)">política de privacidad</a>.
+                </p>
             </form>
         </div>
     </div>
@@ -1021,6 +1060,7 @@
         <div class="f-col">
             <h4>Servicios</h4>
             <ul>
+                <li><a href="consultoria.html">Consultoría territorial</a></li>
                 <li><a href="#servicios">SIG & Cartografía</a></li>
                 <li><a href="#servicios">Estudios DIA/EIA</a></li>
                 <li><a href="#servicios">Teledetección</a></li>
@@ -1057,7 +1097,17 @@
     <div class="footer-bot">
         <span>© 2026 Geopolis Consultores · Todos los derechos reservados</span>
         <span class="footer-legal">
-            <a href="acerca-de.html">Acerca de</a> · <a href="privacidad.html">Política de Privacidad</a>
+            <a href="acerca-de.html">Acerca de</a> ·
+            <a href="privacidad.html">Política de Privacidad</a> ·
+            <a href="terminos-sitio.html">Términos del sitio</a>
+        </span>
+    </div>
+    <div class="footer-bot" style="border-top:none;padding-top:.9rem">
+        <span style="line-height:1.7">
+            Los servicios profesionales los presta Sociedad de Profesionales Geopolis Consultores
+            Limitada, <span class="rut">RUT 78.307.503-2</span>, mediante boleta de honorarios o
+            factura exenta según corresponda. Las plataformas y la formación se contratan por
+            separado.
         </span>
     </div>
 </footer>
