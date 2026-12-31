@@ -203,19 +203,27 @@
         .srv-ico.green{background:var(--green-dim);color:var(--green)}
         .srv-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin-bottom:.75rem;position:relative;z-index:1}
         .srv-card p{font-size:.84rem;color:var(--muted);line-height:1.72;position:relative;z-index:1}
-        .plug-list{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-direction:column;gap:.8rem;position:relative;z-index:1}
-        .plug-list li{display:flex;gap:.9rem;align-items:flex-start;font-size:.84rem;color:var(--muted);line-height:1.66}
         .plug-ico{width:34px;height:34px;flex:0 0 34px;border-radius:9px;display:block}
         .plug-ico.claro{background:#f4f8f6;padding:3px}
-        .plug-list b{color:var(--text);font-weight:600}
-        .plug-list .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--muted);margin-left:.5rem;letter-spacing:.03em}
-        .plug-list .estado.ok{color:var(--green)}
+        .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--muted);letter-spacing:.03em}
+        .estado.ok{color:var(--green)}
+        .plug-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;position:relative;z-index:1}
+        .plug-btn{display:flex;align-items:center;gap:.75rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.7rem 1rem;cursor:pointer;font-family:inherit;color:var(--text);text-align:left;transition:border-color .25s,transform .25s}
+        .plug-btn:hover,.plug-btn:focus-visible{border-color:rgba(0,245,147,.4);transform:translateY(-2px)}
+        .plug-btn .plug-nom{font-family:'Space Grotesk',sans-serif;font-size:.86rem;font-weight:600;display:block}
+        .plug-modal{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:1.2rem}
+        .plug-modal[hidden]{display:none}
+        .plug-back{position:absolute;inset:0;background:rgba(5,13,26,.78);backdrop-filter:blur(3px)}
+        .plug-box{position:relative;max-width:460px;width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:1.8rem;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+        .plug-box h4{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin:.9rem 0 .35rem}
+        .plug-box p{font-size:.86rem;color:var(--muted);line-height:1.72;margin-top:.7rem}
+        .plug-x{position:absolute;top:.7rem;right:.9rem;background:none;border:0;color:var(--muted);font-size:1.5rem;line-height:1;cursor:pointer;padding:.2rem .4rem}
+        .plug-x:hover,.plug-x:focus-visible{color:var(--text)}
         .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1.1rem;position:relative;z-index:1}
         .tag{font-size:.7rem;padding:.18rem .55rem;border-radius:50px;border:1px solid var(--border);color:var(--muted);font-family:'JetBrains Mono',monospace}
         .srv-more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.1rem;font-size:.8rem;font-weight:600;color:var(--cyan);text-decoration:none;position:relative;z-index:1}
         .srv-more i{font-size:.72rem;transition:transform .25s}
         .srv-grid-4{grid-template-columns:repeat(4,1fr)}
-        .srv-wide{grid-column:span 2}
         .srv-sub{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600;color:var(--text);margin:3.5rem 0 1.4rem}
         .srv-more:hover i{transform:translateX(3px)}
         .srv-ico.logo{background:none;padding:0}
@@ -335,7 +343,6 @@
         }
         @media(max-width:580px){
             .srv-grid,.srv-grid-4,.team-grid{grid-template-columns:1fr}
-            .srv-wide{grid-column:auto}
             .form-row{grid-template-columns:1fr}
             .footer-top{grid-template-columns:1fr}
             .footer-bot{flex-direction:column;gap:.4rem;text-align:center}
@@ -745,33 +752,39 @@
         <div class="srv-grid">
 
             <!-- Plugins para QGIS -->
-            <div class="srv-card c-green reveal srv-wide">
+            <div class="srv-card c-green reveal">
                 <div class="law-ref green">Código abierto · plugins para QGIS</div>
                 <h3>Plugins para QGIS</h3>
-                <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo. Los dos primeros están publicados en el repositorio oficial.</p>
-                <ul class="plug-list">
-                    <li>
-                        <img class="plug-ico claro" src="assests/nomade/nomade-logo.svg" width="34" height="34" alt="Logo de Territorio Nomade">
-                        <div><b>Territorio Nomade</b><span class="estado ok">disponible</span><br>
-                        Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla.</div>
-                    </li>
-                    <li>
-                        <img class="plug-ico" src="assests/atalaya/atalaya-logo.svg" width="34" height="34" alt="Logo de Atalaya">
-                        <div><b>Atalaya</b><span class="estado">en prueba</span><br>
-                        Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando.</div>
-                    </li>
-                    <li>
-                        <img class="plug-ico" src="assests/econometria/econometria-logo.svg" width="34" height="34" alt="Logo de Econometría">
-                        <div><b>Econometría</b><span class="estado">en desarrollo</span><br>
-                        Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo.</div>
-                    </li>
-                </ul>
+                <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo. Los dos primeros están publicados en el repositorio oficial. Abre cada uno para ver qué hace.</p>
+                <div class="plug-row">
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/nomade/nomade-logo.svg" data-claro="1"
+                        data-nombre="Territorio Nomade" data-estado="disponible" data-ok="1"
+                        data-texto="Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla, con planes para profesionales, municipios e instituciones."
+                        data-enlace="territorio-nomade" data-enlace-txt="Conocer Territorio Nomade"
+                        data-ext="https://plugins.qgis.org/plugins/Nomade/">
+                        <img class="plug-ico claro" src="assests/nomade/nomade-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Territorio Nomade</span><span class="estado ok">disponible</span></span>
+                    </button>
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/atalaya/atalaya-logo.svg"
+                        data-nombre="Atalaya" data-estado="en prueba"
+                        data-texto="Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna de Chile: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando. Entrega una ficha en lenguaje simple y un mapa listo para imprimir."
+                        data-enlace="atalaya" data-enlace-txt="Conocer Atalaya"
+                        data-ext="https://plugins.qgis.org/plugins/Atalaya/">
+                        <img class="plug-ico" src="assests/atalaya/atalaya-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Atalaya</span><span class="estado">en prueba</span></span>
+                    </button>
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/econometria/econometria-logo.svg"
+                        data-nombre="Econometría" data-estado="en desarrollo"
+                        data-texto="Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo. Todavía no está publicado en el repositorio de QGIS.">
+                        <img class="plug-ico" src="assests/econometria/econometria-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Econometría</span><span class="estado">en desarrollo</span></span>
+                    </button>
+                </div>
                 <div class="tags">
                     <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Censo 2024</span><span class="tag">Riesgo</span><span class="tag">Accesibilidad</span>
-                </div>
-                <div class="srv-links">
-                    <a class="srv-more" href="territorio-nomade">Conocer Territorio Nomade <i class="fas fa-arrow-right"></i></a>
-                    <a class="srv-more" href="atalaya">Conocer Atalaya <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
@@ -1107,6 +1120,19 @@
     </div>
 </footer>
 
+<!-- Diálogo de los plugins -->
+<div class="plug-modal" id="plugModal" hidden>
+    <div class="plug-back" data-cerrar></div>
+    <div class="plug-box" role="dialog" aria-modal="true" aria-labelledby="plugTit">
+        <button type="button" class="plug-x" data-cerrar aria-label="Cerrar">&times;</button>
+        <img id="plugLogo" class="plug-ico" width="34" height="34" alt="">
+        <h4 id="plugTit"></h4>
+        <span id="plugEst" class="estado"></span>
+        <p id="plugTxt"></p>
+        <div class="srv-links" id="plugLinks"></div>
+    </div>
+</div>
+
 <script>
 /* ── NAVBAR SCROLL ── */
 const nav = document.getElementById('navbar');
@@ -1319,6 +1345,64 @@ contactForm.addEventListener('submit', async (e) => {
     }
 });
 
+/* ===== Diálogo de los plugins de QGIS ===== */
+(function () {
+    const modal = document.getElementById('plugModal');
+    if (!modal) return;
+    const logo = document.getElementById('plugLogo');
+    const tit = document.getElementById('plugTit');
+    const est = document.getElementById('plugEst');
+    const txt = document.getElementById('plugTxt');
+    const links = document.getElementById('plugLinks');
+    const cerrar = modal.querySelector('.plug-x');
+    let quienAbrio = null;
+
+    function enlace(href, texto, externo) {
+        const a = document.createElement('a');
+        a.className = 'srv-more' + (externo ? ' ext' : '');
+        a.href = href;
+        a.textContent = texto + ' ';
+        if (externo) { a.target = '_blank'; a.rel = 'noopener'; }
+        const i = document.createElement('i');
+        i.className = externo ? 'fas fa-arrow-up-right-from-square' : 'fas fa-arrow-right';
+        a.appendChild(i);
+        return a;
+    }
+
+    function abrir(btn) {
+        const d = btn.dataset;
+        logo.src = d.logo;
+        logo.className = 'plug-ico' + (d.claro ? ' claro' : '');
+        logo.alt = 'Logo de ' + d.nombre;
+        tit.textContent = d.nombre;
+        est.textContent = d.estado;
+        est.className = 'estado' + (d.ok ? ' ok' : '');
+        txt.textContent = d.texto;
+        links.textContent = '';
+        if (d.enlace) links.appendChild(enlace(d.enlace, d.enlaceTxt, false));
+        if (d.ext) links.appendChild(enlace(d.ext, 'plugins.qgis.org', true));
+        quienAbrio = btn;
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        cerrar.focus();
+    }
+
+    function cerrarlo() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (quienAbrio) { quienAbrio.focus(); quienAbrio = null; }
+    }
+
+    document.querySelectorAll('.plug-btn').forEach(function (b) {
+        b.addEventListener('click', function () { abrir(b); });
+    });
+    modal.querySelectorAll('[data-cerrar]').forEach(function (e) {
+        e.addEventListener('click', cerrarlo);
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) cerrarlo();
+    });
+})();
 </script>
 <script src="/assests/js/proteccion.js"></script>
 </body>
