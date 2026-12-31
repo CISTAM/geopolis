@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Geopolis Consultores: consultora territorial, ambiental y de riesgos en Chile. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial, DIA/EIA, teledetección y plataformas geoespaciales web.">
-    <meta name="keywords" content="consultora territorial Chile, consultora ambiental, consultora de riesgos, SIG Chile, PACCC, PRRD, PCE, ordenamiento territorial, DIA EIA, geógrafos Chile, plataforma geoespacial">
+    <meta name="description" content="Geopolis Consultores: consultora territorial, ambiental y de riesgos en Chile. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial, teledetección y plataformas geoespaciales web.">
+    <meta name="keywords" content="consultora territorial Chile, consultora ambiental, consultora de riesgos, SIG Chile, PACCC, PRRD, PCE, ordenamiento territorial, geógrafos Chile, plataforma geoespacial">
     <link rel="canonical" href="https://www.geopolis.cl/">
     <title>Geopolis Consultores | Consultora Territorial, Ambiental y de Riesgos en Chile</title>
 
@@ -12,14 +12,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.geopolis.cl/">
     <meta property="og:title" content="Geopolis Consultores | Consultora Territorial, Ambiental y de Riesgos en Chile">
-    <meta property="og:description" content="Consultoría territorial, ambiental y de riesgos. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial, DIA/EIA y plataformas geoespaciales web para Chile.">
+    <meta property="og:description" content="Consultoría territorial, ambiental y de riesgos. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial y plataformas geoespaciales web para Chile.">
     <meta property="og:image" content="https://www.geopolis.cl/assests/wordmark-geopolis.png">
     <meta property="og:locale" content="es_CL">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Geopolis Consultores | Consultora Territorial, Ambiental y de Riesgos en Chile">
-    <meta name="twitter:description" content="Consultoría territorial, ambiental y de riesgos. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial, DIA/EIA y plataformas geoespaciales web para Chile.">
+    <meta name="twitter:description" content="Consultoría territorial, ambiental y de riesgos. SIG, PACCC, PRRD, PCE, Ordenamiento Territorial y plataformas geoespaciales web para Chile.">
     <meta name="twitter:image" content="https://www.geopolis.cl/assests/wordmark-geopolis.png">
 
     <link rel="icon" type="image/svg+xml" href="assests/logo-geopolis.svg">
@@ -52,7 +52,8 @@
         "addressCountry": "CL"
       },
       "sameAs": [
-        "https://www.linkedin.com/company/geopolis-consultores"
+        "https://www.linkedin.com/company/geopolis-consultores",
+        "https://github.com/geopolis-labs"
       ],
       "founder": [
         {
@@ -83,7 +84,6 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "PRRD - Plan de Reducción del Riesgo de Desastres" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "PCE - Plan Comunal de Emergencias" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ordenamiento Territorial" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DIA / EIA - Impacto Ambiental" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Catastro de Arbolado Urbano" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataforma Geoespacial Web" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SIG & Cartografía Digital" } },
@@ -146,9 +146,6 @@
         .btn-fill:hover{transform:translateY(-2px);box-shadow:0 10px 35px rgba(86,191,86,.38)}
         .btn-ghost{display:inline-flex;align-items:center;gap:.6rem;background:transparent;color:var(--text);padding:.88rem 1.9rem;border-radius:8px;text-decoration:none;font-weight:500;font-size:.92rem;border:1px solid var(--border);transition:all .3s}
         .btn-ghost:hover{border-color:rgba(86,191,86,.4);color:var(--cyan);background:rgba(86,191,86,.05)}
-        .hero-bottom{display:flex;gap:3.5rem;margin-top:5rem;animation:fadeUp .8s .7s ease both}
-        .h-stat-num{font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:var(--cyan)}
-        .h-stat-lbl{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
         .scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:.4rem;animation:fadeUp 1s 1.2s ease both;opacity:0}
         .scroll-hint.show{opacity:1}
         .scroll-line{width:1px;height:48px;background:linear-gradient(to bottom,var(--cyan),transparent);animation:scrollAnim 2s infinite}
@@ -168,24 +165,17 @@
         .reveal.visible{opacity:1;transform:translateY(0)}
         .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
         .d4{transition-delay:.4s}.d5{transition-delay:.5s}.d6{transition-delay:.6s}
-        .d7{transition-delay:.7s}.d8{transition-delay:.8s}.d9{transition-delay:.9s}.d10{transition-delay:1s}
+        .d7{transition-delay:.7s}.d8{transition-delay:.8s}
 
         /* ── NOSOTROS ── */
         #nosotros{background:var(--bg2);position:relative;overflow:hidden}
         #nosotros::after{content:'GEOPOLIS';position:absolute;right:-3rem;top:50%;transform:translateY(-50%);font-family:'Space Grotesk',sans-serif;font-size:13rem;font-weight:800;color:rgba(255,255,255,.018);user-select:none;white-space:nowrap;pointer-events:none}
-        .nos-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
-        .nos-feats{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+        .nos-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
         .nos-feat{display:flex;align-items:flex-start;gap:1rem;padding:1rem 1.1rem;background:var(--bg3);border-radius:var(--r);border:1px solid var(--border);transition:border-color .3s}
         .nos-feat:hover{border-color:rgba(86,191,86,.3)}
         .feat-ico{width:40px;height:40px;border-radius:8px;background:var(--cyan-dim);display:flex;align-items:center;justify-content:center;color:var(--cyan);flex-shrink:0;font-size:.9rem}
         .feat-txt h4{font-family:'Space Grotesk',sans-serif;font-size:.88rem;font-weight:600;margin-bottom:.2rem}
         .feat-txt p{font-size:.8rem;color:var(--muted)}
-        .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-        .stat-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:2rem;text-align:center;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
-        .stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--purple))}
-        .stat-card:hover{transform:translateY(-4px);border-color:rgba(86,191,86,.28)}
-        .stat-num{font-family:'Space Grotesk',sans-serif;font-size:2.8rem;font-weight:700;color:var(--cyan);line-height:1}
-        .stat-lbl{font-size:.78rem;color:var(--muted);margin-top:.5rem;line-height:1.4}
 
         /* ── SERVICIOS ── */
         #servicios{background:var(--bg)}
@@ -207,12 +197,28 @@
         .srv-ico.green{background:var(--green-dim);color:var(--green)}
         .srv-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin-bottom:.75rem;position:relative;z-index:1}
         .srv-card p{font-size:.84rem;color:var(--muted);line-height:1.72;position:relative;z-index:1}
+        .plug-ico{width:34px;height:34px;flex:0 0 34px;border-radius:9px;display:block}
+        .plug-ico.claro{background:#f4f8f6;padding:3px}
+        .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--muted);letter-spacing:.03em}
+        .estado.ok{color:var(--green)}
+        .plug-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;position:relative;z-index:1}
+        .plug-btn{display:flex;align-items:center;gap:.75rem;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:.7rem 1rem;cursor:pointer;font-family:inherit;color:var(--text);text-align:left;transition:border-color .25s,transform .25s}
+        .plug-btn:hover,.plug-btn:focus-visible{border-color:rgba(0,245,147,.4);transform:translateY(-2px)}
+        .plug-btn .plug-nom{font-family:'Space Grotesk',sans-serif;font-size:.86rem;font-weight:600;display:block}
+        .plug-modal{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:1.2rem}
+        .plug-modal[hidden]{display:none}
+        .plug-back{position:absolute;inset:0;background:rgba(5,13,26,.78);backdrop-filter:blur(3px)}
+        .plug-box{position:relative;max-width:460px;width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:1.8rem;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+        .plug-box h4{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin:.9rem 0 .35rem}
+        .plug-box p{font-size:.86rem;color:var(--muted);line-height:1.72;margin-top:.7rem}
+        .plug-x{position:absolute;top:.7rem;right:.9rem;background:none;border:0;color:var(--muted);font-size:1.5rem;line-height:1;cursor:pointer;padding:.2rem .4rem}
+        .plug-x:hover,.plug-x:focus-visible{color:var(--text)}
         .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1.1rem;position:relative;z-index:1}
         .tag{font-size:.7rem;padding:.18rem .55rem;border-radius:50px;border:1px solid var(--border);color:var(--muted);font-family:'JetBrains Mono',monospace}
         .srv-more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.1rem;font-size:.8rem;font-weight:600;color:var(--cyan);text-decoration:none;position:relative;z-index:1}
         .srv-more i{font-size:.72rem;transition:transform .25s}
         .srv-grid-4{grid-template-columns:repeat(4,1fr)}
-        .srv-sub{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600;color:var(--text);margin:3.5rem 0 1.4rem}
+        .srv-grid-2{grid-template-columns:repeat(2,1fr)}
         .srv-more:hover i{transform:translateX(3px)}
         .srv-ico.logo{background:none;padding:0}
         .srv-ico.logo img{width:50px;height:50px;display:block;border-radius:11px}
@@ -302,10 +308,13 @@
 
         /* ── FOOTER ── */
         footer{background:#030810;border-top:1px solid var(--border);padding:3.5rem 2.5rem 2rem}
-        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+        .footer-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:3rem}
         .f-brand p{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:1rem}
         .f-brand p span{color:var(--cyan)}
-        .f-desc{font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.5rem}
+        .f-desc{font-size:.83rem;color:var(--muted);line-height:1.7}
+        .f-brand .f-dato{font-family:'Inter',sans-serif;font-size:.83rem;font-weight:400;color:var(--muted);margin-bottom:1.5rem}
+        .f-dato a{color:var(--muted);text-decoration:none;transition:color .3s}
+        .f-dato a:hover{color:var(--cyan)}
         .f-social{display:flex;gap:.7rem}
         .f-social a{width:35px;height:35px;border-radius:8px;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;font-size:.82rem;transition:all .3s}
         .f-social a:hover{background:var(--cyan-dim);border-color:rgba(86,191,86,.4);color:var(--cyan)}
@@ -322,17 +331,17 @@
         @media(max-width:1200px){.nav-links{gap:1.3rem}.nav-links a{font-size:.84rem}}
         @media(max-width:900px){
             .nav-links{display:none}.nav-toggle{display:block}
-            .nos-grid,.plat-grid,.contact-grid{grid-template-columns:1fr}
+            .plat-grid,.contact-grid{grid-template-columns:1fr}
+            .nos-feats{grid-template-columns:1fr}
             .srv-hdr{grid-template-columns:1fr}
-            .srv-grid,.srv-grid-4{grid-template-columns:1fr 1fr}
+            .srv-grid,.srv-grid-4,.srv-grid-2{grid-template-columns:1fr 1fr}
             .team-grid{grid-template-columns:1fr 1fr}
             .footer-top{grid-template-columns:1fr 1fr}
             section{padding:5rem 1.5rem}
         }
         @media(max-width:580px){
-            .srv-grid,.srv-grid-4,.team-grid{grid-template-columns:1fr}
+            .srv-grid,.srv-grid-4,.srv-grid-2,.team-grid{grid-template-columns:1fr}
             .form-row{grid-template-columns:1fr}
-            .hero-bottom{gap:2rem}
             .footer-top{grid-template-columns:1fr}
             .footer-bot{flex-direction:column;gap:.4rem;text-align:center}
         }
@@ -344,11 +353,7 @@
             .hero-sub{font-size:.96rem;margin-bottom:2.2rem}
             .hero-ctas{flex-direction:column;align-items:stretch}
             .hero-ctas a{justify-content:center}
-            .hero-bottom{flex-wrap:wrap;gap:1.4rem 2rem;margin-top:3rem}
             section{padding:3.6rem 1.2rem}
-            .stats-grid{grid-template-columns:1fr 1fr;gap:.9rem}
-            .stat-card{padding:1.4rem}
-            .stat-num{font-size:2.1rem}
             .srv-card,.team-card{padding:1.5rem}
             .c-form{padding:1.6rem}
             .stitle{font-size:clamp(1.6rem,7vw,2.1rem)}
@@ -379,7 +384,8 @@
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="consultoria.html">Consultoría</a></li>
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#plataforma">SITIC</a></li>
         <li><a href="#idi">I+D+I</a></li>
         <li><a href="#equipo">Equipo</a></li>
         <li><a href="#cumplimiento">Cumplimiento</a></li>
@@ -405,9 +411,9 @@
             <span class="gradient">en decisiones territoriales</span>
         </h1>
         <p class="hero-sub">
-            Somos un equipo de geógrafos especializados en SIG, estudios ambientales,
-            teledetección y desarrollo de plataformas geoespaciales web para apoyar
-            la gestión del territorio en Chile.
+            Somos un equipo de geógrafos. Hacemos <strong>consultoría</strong> territorial y
+            ambiental, y construimos la <strong>tecnología</strong> con que se analiza el
+            territorio. Dos líneas, que se contratan por separado.
         </p>
         <div class="hero-ctas">
             <a href="#servicios" class="btn-fill">
@@ -416,11 +422,6 @@
             <a href="#plataforma" class="btn-ghost">
                 <i class="fas fa-globe"></i>Visualizador Geo
             </a>
-        </div>
-        <div class="hero-bottom">
-            <div><div class="h-stat-num">3</div><div class="h-stat-lbl">Profesionales</div></div>
-            <div><div class="h-stat-num">6+</div><div class="h-stat-lbl">Especialidades</div></div>
-            <div><div class="h-stat-num">100%</div><div class="h-stat-lbl">Dedicación</div></div>
         </div>
     </div>
     <div class="scroll-hint show">
@@ -433,18 +434,20 @@
 ════════════════════════════════════════ -->
 <section id="nosotros">
     <div class="container">
-        <div class="nos-grid">
+        <div class="srv-hdr">
             <div class="reveal">
                 <div class="stag">Quiénes somos</div>
                 <h2 class="stitle">Geografía con<br><em>visión normativa</em></h2>
-                <p class="sdesc">
-                    Combinamos formación geográfica con conocimiento profundo de la normativa
-                    territorial chilena. Apoyamos a municipios, gobiernos regionales y privados
-                    en la formulación de instrumentos de planificación, gestión del riesgo y
-                    estudios ambientales exigidos por la legislación vigente, articulando SIG
-                    y tecnología en cada etapa del proceso.
-                </p>
-                <div class="nos-feats">
+            </div>
+            <p class="sdesc reveal d1">
+                Combinamos formación geográfica con conocimiento profundo de la normativa
+                territorial chilena. Apoyamos a municipios, gobiernos regionales y privados
+                en la formulación de instrumentos de planificación, gestión del riesgo y
+                estudios ambientales exigidos por la legislación vigente, articulando SIG
+                y tecnología en cada etapa del proceso.
+            </p>
+        </div>
+        <div class="nos-feats">
                     <div class="nos-feat reveal d1">
                         <div class="feat-ico"><i class="fas fa-gavel"></i></div>
                         <div class="feat-txt">
@@ -466,26 +469,6 @@
                             <p>Equipo con expertise en geografía, análisis ambiental y plataformas digitales territoriales para una solución completa.</p>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="stats-grid reveal d2">
-                <div class="stat-card">
-                    <div class="stat-num" data-target="20" data-suffix="+">0</div>
-                    <div class="stat-lbl">Años de experiencia<br>acumulada</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-num" data-target="6" data-suffix="">0</div>
-                    <div class="stat-lbl">Áreas de<br>especialización</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-num" data-target="6" data-suffix="+">0</div>
-                    <div class="stat-lbl">Regiones donde<br>hemos operado</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-num" data-target="3" data-suffix="">0</div>
-                    <div class="stat-lbl">Socios geógrafos<br>que firman los estudios</div>
-                </div>
-            </div>
         </div>
     </div>
 </section>
@@ -502,11 +485,10 @@
             </div>
             <div class="reveal d1">
                 <p class="sdesc" style="margin-bottom:1rem">
-                    Dos cosas distintas, y conviene no confundirlas. Abajo están los
-                    <strong>servicios profesionales</strong>: estudios e instrumentos que prestan
-                    personalmente los socios geógrafos. Más abajo, las
-                    <strong>plataformas y la formación</strong>, que son productos con su propia
-                    contratación.
+                    <strong>Servicios profesionales</strong>: estudios e instrumentos que prestan
+                    personalmente los socios geógrafos, bajo la sociedad de profesionales. Las
+                    plataformas, la formación y la I+D+I van en las secciones siguientes, porque
+                    son productos con su propia contratación.
                 </p>
                 <a href="consultoria.html" class="srv-more">Ver la línea de consultoría <i class="fas fa-arrow-right"></i></a>
             </div>
@@ -536,30 +518,19 @@
                 </div>
             </div>
 
-            <!-- PRRD -->
+            <!-- PRRD y PCE -->
             <div class="srv-card c-orange reveal d2">
                 <div class="srv-ico orange"><i class="fas fa-shield-halved"></i></div>
                 <div class="law-ref orange">Ley 21.364 · Sistema Nacional PRRD</div>
-                <h3>PRRD</h3>
-                <p>Plan de Reducción del Riesgo de Desastres. Identificación y zonificación de amenazas, análisis de vulnerabilidad territorial y definición de medidas de reducción del riesgo a escala comunal.</p>
+                <h3>PRRD y PCE</h3>
+                <p>Plan de Reducción del Riesgo de Desastres y Plan Comunal de Emergencias, los dos que pide la misma ley. Zonificación de amenazas y análisis de vulnerabilidad territorial, y la estructura, los protocolos de respuesta y las áreas seguras con que la comuna enfrenta la emergencia.</p>
                 <div class="tags">
-                    <span class="tag">Riesgo</span><span class="tag">Amenazas</span><span class="tag">SENAPRED</span>
-                </div>
-            </div>
-
-            <!-- PCE -->
-            <div class="srv-card c-red reveal d3">
-                <div class="srv-ico red"><i class="fas fa-triangle-exclamation"></i></div>
-                <div class="law-ref red">Ley 21.364 · SNPRD</div>
-                <h3>PCE</h3>
-                <p>Plan Comunal de Emergencias. Estructura organizacional, protocolos de respuesta, identificación de recursos y zonificación de áreas seguras para la gestión de emergencias comunales.</p>
-                <div class="tags">
-                    <span class="tag">Emergencias</span><span class="tag">Municipal</span><span class="tag">Protocolos</span>
+                    <span class="tag">Riesgo</span><span class="tag">Amenazas</span><span class="tag">Emergencias</span><span class="tag">SENAPRED</span>
                 </div>
             </div>
 
             <!-- Ordenamiento Territorial -->
-            <div class="srv-card c-purple reveal d4">
+            <div class="srv-card c-purple reveal d3">
                 <div class="srv-ico purple"><i class="fas fa-city"></i></div>
                 <div class="law-ref purple">LGUC DFL-458 · Ley 21.450</div>
                 <h3>Ordenamiento Territorial</h3>
@@ -569,19 +540,8 @@
                 </div>
             </div>
 
-            <!-- DIA / EIA -->
-            <div class="srv-card c-green reveal d5">
-                <div class="srv-ico green"><i class="fas fa-seedling"></i></div>
-                <div class="law-ref green">Ley 19.300 · Bases del Medio Ambiente</div>
-                <h3>DIA / EIA</h3>
-                <p>Declaraciones e Informes de Impacto Ambiental para ingreso al Sistema de Evaluación Ambiental (SEA). Diagnósticos territoriales y seguimiento de compromisos ambientales de proyectos.</p>
-                <div class="tags">
-                    <span class="tag">SEIA</span><span class="tag">SEA</span><span class="tag">Impacto Ambiental</span>
-                </div>
-            </div>
-
             <!-- Catastro de Arbolado Urbano -->
-            <div class="srv-card c-green reveal d6">
+            <div class="srv-card c-green reveal d4">
                 <div class="srv-ico green"><i class="fas fa-tree"></i></div>
                 <h3>Catastro de Arbolado Urbano</h3>
                 <p>Identificación, medición y diagnóstico del arbolado en espacio público, con apoyo de visión computacional para reducir el tiempo de terreno frente a un catastro manual.</p>
@@ -592,7 +552,7 @@
             </div>
 
             <!-- Soluciones basadas en la Naturaleza -->
-            <div class="srv-card c-green reveal d7">
+            <div class="srv-card c-green reveal d5">
                 <div class="srv-ico green"><i class="fas fa-leaf"></i></div>
                 <div class="law-ref green">Ley 21.455 · Marco de Cambio Climático</div>
                 <h3>Soluciones basadas en la Naturaleza</h3>
@@ -604,7 +564,7 @@
             </div>
 
             <!-- SIG & Cartografía Digital -->
-            <div class="srv-card c-cyan reveal d8">
+            <div class="srv-card c-cyan reveal d6">
                 <div class="srv-ico cyan"><i class="fas fa-map"></i></div>
                 <h3>SIG & Cartografía Digital</h3>
                 <p>Análisis espacial, elaboración de cartografía temática y bases de datos geográficas para apoyar la toma de decisiones territoriales.</p>
@@ -614,7 +574,7 @@
             </div>
 
             <!-- Teledetección & Drones -->
-            <div class="srv-card c-purple reveal d9">
+            <div class="srv-card c-purple reveal d7">
                 <div class="srv-ico purple"><i class="fas fa-satellite"></i></div>
                 <h3>Teledetección & Drones</h3>
                 <p>Captura y procesamiento de imágenes satelitales y vuelos con drones para monitoreo ambiental, ortomosaicos y modelos digitales de terreno.</p>
@@ -624,7 +584,7 @@
             </div>
 
             <!-- Soluciones basadas en IA -->
-            <div class="srv-card c-purple reveal d10">
+            <div class="srv-card c-purple reveal d8">
                 <div class="srv-ico purple"><i class="fas fa-brain"></i></div>
                 <h3>Soluciones basadas en IA</h3>
                 <p>Machine learning sobre imagen, gemelos digitales y automatización de catastros y reportes. Stack abierto en lo que se entrega y revisión profesional de toda salida de un modelo.</p>
@@ -636,17 +596,31 @@
 
         </div>
 
-        <h3 class="srv-sub reveal">Plataformas y formación</h3>
-        <p class="sdesc reveal" style="font-size:.9rem;max-width:720px;margin:-.7rem 0 1.5rem">
-            Productos y plataformas, no estudios: se contratan y se facturan por separado de los
-            servicios profesionales de arriba. Las que todavía están en desarrollo lo dicen en su
-            propia ficha.
-        </p>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     PLATAFORMAS Y FORMACIÓN
+════════════════════════════════════════ -->
+<section id="productos">
+    <div class="container">
+        <div class="srv-hdr">
+            <div class="reveal">
+                <div class="stag">Productos con su propia contratación</div>
+                <h2 class="stitle">Plataformas<br><em>y formación</em></h2>
+            </div>
+            <p class="sdesc reveal d1">
+                Productos y plataformas, no estudios: se contratan y se facturan por separado de
+                los servicios profesionales. Las que todavía están en desarrollo lo dicen en su
+                propia ficha.
+            </p>
+        </div>
         <div class="srv-grid srv-grid-4">
 
             <!-- Plataforma Geoespacial Web (SITIC) -->
             <div class="srv-card c-cyan reveal d7">
                 <div class="srv-ico cyan"><i class="fas fa-map-location-dot"></i></div>
+                <div class="law-ref">Pilotaje institucional</div>
                 <h3>Plataforma Geoespacial Web · SITIC</h3>
                 <p>Nuestro geoportal propio para explorar, analizar y compartir capas geográficas en línea. Desarrollo a medida de plataformas SIG web para instituciones y proyectos.</p>
                 <div class="tags">
@@ -701,14 +675,14 @@
                 <div class="stag">Nuestro geoportal</div>
                 <div class="plat-badge">
                     <i class="fas fa-circle" style="font-size:.45rem;animation:pulseDot 2s infinite"></i>
-                    Lanzamiento próximo
+                    Pilotaje institucional
                 </div>
                 <h2 class="stitle"><em>SITIC</em><br>El geoportal de Geopolis</h2>
                 <p class="sdesc">
                     SITIC (Sistema de Información Territorial e Inteligencia de Captura) es nuestra
-                    plataforma web de captura, análisis y visualización de datos geográficos, en
-                    desarrollo activo. Una herramienta para explorar, analizar y compartir datos
-                    territoriales de forma intuitiva, colaborativa y abierta.
+                    plataforma web de captura, análisis y visualización de datos geográficos. Hoy
+                    está en <strong>pilotaje con instituciones</strong>: se trabaja caso a caso,
+                    con una institución a la vez, y todavía no se ofrece como licencia.
                 </p>
                 <div class="plat-feats">
                     <div class="plat-feat"><i class="fas fa-check-circle ok"></i><span>Capas vectoriales y raster en tiempo real</span></div>
@@ -742,7 +716,7 @@
                             <div class="cs-box">
                                 <span class="cs-icon">🌍</span>
                                 <h3>SITIC</h3>
-                                <p>En desarrollo · Lanzamiento próximo · Geopolis 2026</p>
+                                <p>Pilotaje institucional · Geopolis 2026</p>
                             </div>
                         </div>
                     </div>
@@ -764,43 +738,52 @@
             </div>
             <p class="sdesc reveal d1">
                 Nuestro brazo tecnológico: productos propios que llevan el análisis territorial
-                a quien lo necesita, desde el escritorio del geógrafo hasta el WhatsApp del vecino.
+                a quien lo necesita, desde el escritorio del geógrafo hasta el celular en terreno.
+                Son productos, no estudios: se contratan y se facturan por separado de los
+                servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.
             </p>
         </div>
-        <div class="srv-grid">
+        <div class="srv-grid srv-grid-2">
 
-            <!-- Territorio Nomade -->
+            <!-- Plugins para QGIS -->
             <div class="srv-card c-green reveal">
-                <div class="srv-ico logo claro"><img src="assests/nomade/nomade-logo.svg" width="50" height="50" alt="Logo de Nomade"></div>
-                <div class="law-ref green">Disponible · plugin para QGIS</div>
-                <h3>Territorio Nomade</h3>
-                <p>Tu comuna, provincia o región recortada, al día y lista para analizar en QGIS, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla, con planes para profesionales, municipios e instituciones.</p>
+                <div class="law-ref green">Código abierto · plugins para QGIS</div>
+                <h3>Plugins para QGIS</h3>
+                <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo. Los dos primeros están publicados en el repositorio oficial. Abre cada uno para ver qué hace.</p>
+                <div class="plug-row">
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/nomade/nomade-logo.svg" data-claro="1"
+                        data-nombre="Territorio Nomade" data-estado="disponible" data-ok="1"
+                        data-texto="Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla, con planes para profesionales, municipios e instituciones."
+                        data-enlace="territorio-nomade" data-enlace-txt="Conocer Territorio Nomade"
+                        data-ext="https://plugins.qgis.org/plugins/Nomade/">
+                        <img class="plug-ico claro" src="assests/nomade/nomade-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Territorio Nomade</span><span class="estado ok">disponible</span></span>
+                    </button>
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/atalaya/atalaya-logo.svg"
+                        data-nombre="Atalaya" data-estado="en prueba"
+                        data-texto="Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna de Chile: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando. Entrega una ficha en lenguaje simple y un mapa listo para imprimir."
+                        data-enlace="atalaya" data-enlace-txt="Conocer Atalaya"
+                        data-ext="https://plugins.qgis.org/plugins/Atalaya/">
+                        <img class="plug-ico" src="assests/atalaya/atalaya-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Atalaya</span><span class="estado">en prueba</span></span>
+                    </button>
+                    <button type="button" class="plug-btn" aria-haspopup="dialog"
+                        data-logo="assests/econometria/econometria-logo.svg"
+                        data-nombre="Econometría" data-estado="en desarrollo"
+                        data-texto="Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo. Todavía no está publicado en el repositorio de QGIS.">
+                        <img class="plug-ico" src="assests/econometria/econometria-logo.svg" width="34" height="34" alt="">
+                        <span><span class="plug-nom">Econometría</span><span class="estado">en desarrollo</span></span>
+                    </button>
+                </div>
                 <div class="tags">
-                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Censo 2024</span><span class="tag">Geoanálisis</span>
-                </div>
-                <div class="srv-links">
-                    <a class="srv-more" href="territorio-nomade">Conocer Territorio Nomade <i class="fas fa-arrow-right"></i></a>
-                    <a class="srv-more ext" href="https://plugins.qgis.org/plugins/Nomade/" target="_blank" rel="noopener">plugins.qgis.org <i class="fas fa-arrow-up-right-from-square"></i></a>
-                </div>
-            </div>
-
-            <!-- Atalaya -->
-            <div class="srv-card c-orange reveal d1">
-                <div class="srv-ico logo"><img src="assests/atalaya/atalaya-logo.svg" width="50" height="50" alt="Logo de Atalaya"></div>
-                <div class="law-ref orange">En prueba · plugin para QGIS</div>
-                <h3>Atalaya</h3>
-                <p>Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna de Chile: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando. Entrega una ficha en lenguaje simple y un mapa listo para imprimir.</p>
-                <div class="tags">
-                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Riesgo</span><span class="tag">Censo 2024</span>
-                </div>
-                <div class="srv-links">
-                    <a class="srv-more" href="atalaya">Conocer Atalaya <i class="fas fa-arrow-right"></i></a>
-                    <a class="srv-more ext" href="https://plugins.qgis.org/plugins/Atalaya/" target="_blank" rel="noopener">plugins.qgis.org <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    <span class="tag">QGIS</span><span class="tag">Código abierto</span><span class="tag">Censo 2024</span><span class="tag">Riesgo</span><span class="tag">Accesibilidad</span>
                 </div>
             </div>
 
             <!-- GEOIA -->
-            <div class="srv-card c-purple reveal d2">
+            <div class="srv-card c-purple reveal d1">
                 <div class="srv-ico purple"><i class="fas fa-satellite"></i></div>
                 <div class="law-ref purple">En exploración</div>
                 <h3>GEOIA</h3>
@@ -812,7 +795,7 @@
             </div>
 
             <!-- trazo -->
-            <div class="srv-card c-green reveal d3">
+            <div class="srv-card c-green reveal d2">
                 <div class="srv-ico logo"><img src="assests/trazo/trazo-icono.svg" width="50" height="50" alt="Ícono de trazo" style="border-radius:12px"></div>
                 <div class="law-ref green">En prueba · app de terreno</div>
                 <h3>trazo</h3>
@@ -826,7 +809,19 @@
                 </div>
             </div>
 
-            <!-- Chatbot Metro IA -->
+            <!-- Camille -->
+            <div class="srv-card c-purple reveal d3">
+                <div class="srv-ico logo"><img src="assests/camille/camille-logo.svg" width="50" height="50" alt="Logo de Camille"></div>
+                <div class="law-ref purple">En desarrollo</div>
+                <h3>Camille · por Geopolis</h3>
+                <p>Nuestra inteligencia territorial: el motor que lee el territorio como lo leería un geógrafo. Cruza los datos públicos de un lugar, los pone en contexto y dice dónde hay que mirar y por qué. Lleva el nombre de Camille Vallaux, que escribió que el suelo y el Estado no se entienden por separado. Está en desarrollo.</p>
+                <div class="tags">
+                    <span class="tag">IA</span><span class="tag">Inteligencia territorial</span><span class="tag">Datos públicos</span>
+                </div>
+            </div>
+
+            <!-- Chatbot Metro IA: oculto por ahora, para que la grilla quede pareja.
+                 Para devolverlo, borrar esta línea de apertura y la de cierre de abajo.
             <div class="srv-card c-cyan reveal d4">
                 <div class="srv-ico cyan"><i class="fab fa-whatsapp"></i></div>
                 <div class="law-ref cyan">En diseño</div>
@@ -836,6 +831,7 @@
                     <span class="tag">WhatsApp</span><span class="tag">IA</span><span class="tag">Metro</span><span class="tag">Geoanálisis</span>
                 </div>
             </div>
+            -->
 
         </div>
     </div>
@@ -849,11 +845,6 @@
         <div class="team-hdr reveal">
             <div class="stag">El equipo</div>
             <h2 class="stitle">Tres geógrafos,<br><em>un propósito</em></h2>
-            <p class="sdesc">
-                Tres geógrafos titulados de la Pontificia Universidad Católica de Chile, con posgrados
-                en planificación territorial, gestión del riesgo y SIG. Experiencia en MINVU, IDOM,
-                EULA-UdeC, Itrend, Huella Local y Fundación Superación de la Pobreza.
-            </p>
         </div>
         <div class="team-grid">
             <div class="team-card reveal d1">
@@ -1004,21 +995,25 @@
                     <label>Tipo de servicio</label>
                     <select name="servicio">
                         <option value="">Selecciona un servicio...</option>
-                        <option>PACCC · Plan de Acción Climática Comunal</option>
-                        <option>PRRD · Reducción del Riesgo de Desastres</option>
-                        <option>PCE · Plan Comunal de Emergencias</option>
-                        <option>Ordenamiento territorial</option>
-                        <option>Estudio de Impacto Ambiental (DIA/EIA)</option>
-                        <option>Formulación de proyectos</option>
-                        <option>Soluciones basadas en la Naturaleza</option>
-                        <option>Catastro de arbolado urbano</option>
-                        <option>SIG & Cartografía Digital</option>
-                        <option>Teledetección & Drones</option>
-                        <option>Soluciones basadas en IA</option>
-                        <option>Plataforma geoespacial web</option>
-                        <option>Academia: cursos e-learning</option>
-                        <option>API de Mapas</option>
-                        <option>SIG Corporativo</option>
+                        <optgroup label="Consultoría">
+                            <option>PACCC · Plan de Acción Climática Comunal</option>
+                            <option>PRRD · Reducción del Riesgo de Desastres</option>
+                            <option>PCE · Plan Comunal de Emergencias</option>
+                            <option>Ordenamiento territorial</option>
+                            <option>Formulación de proyectos</option>
+                            <option>Soluciones basadas en la Naturaleza</option>
+                            <option>Catastro de arbolado urbano</option>
+                            <option>SIG & Cartografía Digital</option>
+                            <option>Teledetección & Drones</option>
+                        </optgroup>
+                        <optgroup label="Tecnología">
+                            <option>Territorio Nomade</option>
+                            <option>Soluciones basadas en IA</option>
+                            <option>Plataforma geoespacial web · SITIC</option>
+                            <option>Academia: cursos e-learning</option>
+                            <option>API de Mapas</option>
+                            <option>SIG Corporativo</option>
+                        </optgroup>
                         <option>Otro / Consulta general</option>
                     </select>
                 </div>
@@ -1045,57 +1040,50 @@
 <footer>
     <div class="footer-top">
         <div class="f-brand">
-            <p>Geo<span>polis</span> Consultores</p>
+            <p>Geo<span>polis</span></p>
             <p class="f-desc">
-                Consultoría geoespacial, estudios ambientales y tecnología
-                territorial para Chile y Latinoamérica.
+                Dos líneas de trabajo: consultoría territorial y ambiental, hecha por
+                geógrafos, y tecnología propia para analizar el territorio.
             </p>
+            <p class="f-dato"><a href="mailto:contacto@geopolis.cl">contacto@geopolis.cl</a> · Chile</p>
             <div class="f-social">
                 <a href="https://www.linkedin.com/company/geopolis-consultores" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/geopolis-labs" target="_blank" rel="noopener" aria-label="Geopolis en GitHub"><i class="fab fa-github"></i></a>
             </div>
         </div>
         <div class="f-col">
-            <h4>Servicios</h4>
+            <h4>Consultoría</h4>
             <ul>
                 <li><a href="consultoria.html">Consultoría territorial</a></li>
-                <li><a href="#servicios">SIG & Cartografía</a></li>
-                <li><a href="#servicios">Estudios DIA/EIA</a></li>
-                <li><a href="#servicios">Teledetección</a></li>
-                <li><a href="#servicios">Planificación</a></li>
-                <li><a href="#servicios">Plataformas Web</a></li>
-                <li><a href="#servicios">Análisis Espacial</a></li>
-                <li><a href="academia.html">Academia</a></li>
-                <li><a href="api-mapas.html">API de Mapas</a></li>
-                <li><a href="sig-corporativo.html">SIG Corporativo</a></li>
+                <li><a href="formulacion-proyectos.html">Formulación de proyectos</a></li>
+                <li><a href="soluciones-naturaleza.html">Soluciones basadas en la Naturaleza</a></li>
+                <li><a href="catastro-arbolado.html">Catastro de arbolado</a></li>
                 <li><a href="voluntariado.html">Voluntariado para comunas</a></li>
             </ul>
         </div>
         <div class="f-col">
-            <h4>Empresa</h4>
+            <h4>I+D+I</h4>
             <ul>
-                <li><a href="#nosotros">Quiénes somos</a></li>
-                <li><a href="acerca-de.html">Acerca de</a></li>
-                <li><a href="#equipo">Equipo</a></li>
-                <li><a href="#plataforma">Visualizador</a></li>
-                <li><a href="#idi">I+D+I</a></li>
-                <li><a href="#cumplimiento">Cumplimiento</a></li>
-        <li><a href="voluntariado.html">Voluntariado</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="territorio-nomade.html">Territorio Nomade</a></li>
+                <li><a href="atalaya.html">Atalaya</a></li>
+                <li><a href="#idi">Econometría</a></li>
+                <li><a href="trazo.html">trazo</a></li>
+                <li><a href="#idi">Camille</a></li>
+                <li><a href="geoia.html">GEOIA</a></li>
             </ul>
         </div>
         <div class="f-col">
-            <h4>Contacto</h4>
+            <h4>Plataformas y formación</h4>
             <ul>
-                <li><a href="mailto:contacto@geopolis.cl">contacto@geopolis.cl</a></li>
-                <li>Chile</li>
+                <li><a href="#plataforma">SITIC</a></li>
+                <li><a href="academia.html">Academia</a></li>
+                <li><a href="api-mapas.html">API de Mapas</a></li>
+                <li><a href="sig-corporativo.html">SIG Corporativo</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bot">
-        <span>© 2026 Geopolis Consultores · Todos los derechos reservados</span>
+        <span>© 2026 Geopolis</span>
         <span class="footer-legal">
             <a href="acerca-de.html">Acerca de</a> ·
             <a href="privacidad.html">Política de Privacidad</a> ·
@@ -1103,14 +1091,27 @@
         </span>
     </div>
     <div class="footer-bot" style="border-top:none;padding-top:.9rem">
-        <span style="line-height:1.7">
-            Los servicios profesionales los presta Sociedad de Profesionales Geopolis Consultores
-            Limitada, <span class="rut">RUT 78.307.503-2</span>, mediante boleta de honorarios o
-            factura exenta según corresponda. Las plataformas y la formación se contratan por
-            separado.
+        <span style="line-height:1.8">
+            <strong>Consultoría</strong> · Sociedad de Profesionales Geopolis Consultores Limitada,
+            <span class="rut">RUT 78.307.503-2</span><br>
+            <strong>Tecnología</strong> · productos, plataformas y formación, que se contratan y se
+            facturan por separado · Desarrollada por Dann LeBeau
         </span>
     </div>
 </footer>
+
+<!-- Diálogo de los plugins -->
+<div class="plug-modal" id="plugModal" hidden>
+    <div class="plug-back" data-cerrar></div>
+    <div class="plug-box" role="dialog" aria-modal="true" aria-labelledby="plugTit">
+        <button type="button" class="plug-x" data-cerrar aria-label="Cerrar">&times;</button>
+        <img id="plugLogo" class="plug-ico" width="34" height="34" alt="">
+        <h4 id="plugTit"></h4>
+        <span id="plugEst" class="estado"></span>
+        <p id="plugTxt"></p>
+        <div class="srv-links" id="plugLinks"></div>
+    </div>
+</div>
 
 <script>
 /* ── NAVBAR SCROLL ── */
@@ -1273,24 +1274,6 @@ const revealObs = new IntersectionObserver(entries => {
 }, { threshold: .1 });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-/* ── COUNTER ANIMATION ── */
-const counterObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-        if (!e.isIntersecting || e.target.dataset.done) return;
-        e.target.dataset.done = '1';
-        const target = +e.target.dataset.target;
-        const suffix = e.target.dataset.suffix || '';
-        const dur = 1400, step = target / (dur / 16);
-        let cur = 0;
-        const t = setInterval(() => {
-            cur = Math.min(cur + step, target);
-            e.target.textContent = Math.floor(cur) + suffix;
-            if (cur >= target) clearInterval(t);
-        }, 16);
-    });
-}, { threshold: .5 });
-document.querySelectorAll('[data-target]').forEach(el => counterObs.observe(el));
-
 /* ── FORMULARIO DE CONTACTO ── */
 const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
@@ -1324,6 +1307,64 @@ contactForm.addEventListener('submit', async (e) => {
     }
 });
 
+/* ===== Diálogo de los plugins de QGIS ===== */
+(function () {
+    const modal = document.getElementById('plugModal');
+    if (!modal) return;
+    const logo = document.getElementById('plugLogo');
+    const tit = document.getElementById('plugTit');
+    const est = document.getElementById('plugEst');
+    const txt = document.getElementById('plugTxt');
+    const links = document.getElementById('plugLinks');
+    const cerrar = modal.querySelector('.plug-x');
+    let quienAbrio = null;
+
+    function enlace(href, texto, externo) {
+        const a = document.createElement('a');
+        a.className = 'srv-more' + (externo ? ' ext' : '');
+        a.href = href;
+        a.textContent = texto + ' ';
+        if (externo) { a.target = '_blank'; a.rel = 'noopener'; }
+        const i = document.createElement('i');
+        i.className = externo ? 'fas fa-arrow-up-right-from-square' : 'fas fa-arrow-right';
+        a.appendChild(i);
+        return a;
+    }
+
+    function abrir(btn) {
+        const d = btn.dataset;
+        logo.src = d.logo;
+        logo.className = 'plug-ico' + (d.claro ? ' claro' : '');
+        logo.alt = 'Logo de ' + d.nombre;
+        tit.textContent = d.nombre;
+        est.textContent = d.estado;
+        est.className = 'estado' + (d.ok ? ' ok' : '');
+        txt.textContent = d.texto;
+        links.textContent = '';
+        if (d.enlace) links.appendChild(enlace(d.enlace, d.enlaceTxt, false));
+        if (d.ext) links.appendChild(enlace(d.ext, 'plugins.qgis.org', true));
+        quienAbrio = btn;
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        cerrar.focus();
+    }
+
+    function cerrarlo() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (quienAbrio) { quienAbrio.focus(); quienAbrio = null; }
+    }
+
+    document.querySelectorAll('.plug-btn').forEach(function (b) {
+        b.addEventListener('click', function () { abrir(b); });
+    });
+    modal.querySelectorAll('[data-cerrar]').forEach(function (e) {
+        e.addEventListener('click', cerrarlo);
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) cerrarlo();
+    });
+})();
 </script>
 <script src="/assests/js/proteccion.js"></script>
 </body>

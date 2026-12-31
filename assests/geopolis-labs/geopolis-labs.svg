@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Avatar de la organización geopolis-labs en GitHub.
+  El hexágono de Geopolis, con el meridiano de la marca, y dentro el prompt
+  de una terminal: es la misma casa, vista desde el lado que escribe código.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512"
+     role="img" aria-label="geopolis-labs">
+  <defs>
+    <linearGradient id="labsFondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1a30"/>
+      <stop offset="1" stop-color="#050d1a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="12" fill="url(#labsFondo)"/>
+
+  <!-- El hexágono de la marca -->
+  <polygon points="32,10 51.05,21 51.05,43 32,54 12.95,43 12.95,21"
+           fill="none" stroke="#56bf56" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- El meridiano, tenue, como en el logo del sitio -->
+  <path d="M 17,25 Q 32,19 47,25" fill="none" stroke="#56bf56"
+        stroke-width="1.3" opacity=".4"/>
+
+  <!-- El prompt -->
+  <path d="M 23.5,27 L 29.5,32.5 L 23.5,38" fill="none" stroke="#00f593"
+        stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 33,38 L 41,38" fill="none" stroke="#e8f0ff"
+        stroke-width="3.4" stroke-linecap="round"/>
+</svg>
