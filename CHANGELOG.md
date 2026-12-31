@@ -8,7 +8,8 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 
 ### Added
 
-- **Camille en I+D+I**: compara lo que una comuna declara en su PLADECO con lo que postuló al Sistema Nacional de Inversiones y muestra la brecha. Va como prototipo en desarrollo y sin enlace, porque `camille.geopolis.cl` todavía no responde.
+- **Camille en I+D+I**, como "Camille · por Geopolis": la inteligencia territorial de la casa, el motor que lee el territorio como lo leería un geógrafo, con el origen del nombre en Camille Vallaux. Va declarada en desarrollo y sin enlace, porque `camille.geopolis.cl` todavía no responde. No se publica el piloto ni el análisis de PLADECO y SNI con que se está construyendo: eso es trabajo interno.
+- `assests/camille/camille-logo.svg`, símbolo propio de Camille: la C dibujada como curva de nivel, con la cumbre al centro.
 - `assests/econometria/econometria-logo.svg`, copiado del plugin, para que Econometría aparezca con su símbolo.
 
 ### Changed
@@ -30,8 +31,11 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 - La bajada de I+D+I declara la autoría: "Los desarrolla Dann LeBeau".
 - **La propiedad intelectual de `terminos-sitio` se acota al sitio.** Decía que los textos, la cartografía, el diseño, el código y las marcas "del sitio" son de Geopolis, que leído de corrido alcanzaba al software de los productos. Ahora dice "de este sitio" y agrega que los programas que se muestran —complementos de QGIS, plataformas y aplicaciones— tienen su propia autoría y su propia licencia. Es lo que corresponde mientras los derechos patrimoniales no se hayan cedido.
 - La columna "Tecnología" del pie suma Econometría y Camille, las dos apuntando a la sección de I+D+I, porque todavía no tienen página propia.
+- El ícono de GitHub del pie apuntaba a `#` y ahora apunta a la organización <https://github.com/geopolis-labs>, que se suma también al `sameAs` del JSON-LD.
 
 ### Removed
+
+- Los íconos de Instagram y de X del pie, que apuntaban a `#`: no hay cuentas que enlazar.
 
 - **El servicio DIA / EIA sale del sitio**, por decisión del usuario: es lo que menos se va a hacer. Se va su tarjeta del inicio, su fila en `/consultoria`, su opción en los dos formularios, su `Offer` del JSON-LD, su enlace del pie y las menciones a DIA/EIA en la descripción, las `keywords` y las metas de Open Graph y Twitter. También sale la Ley 19.300 de la lista de normas de `acerca-de` y la tarjeta del `brochure.html`.
 - El bloque de cifras del hero, que después de sacar las de relleno quedaba con un solo dato suelto y un hueco debajo. Con él se van las reglas `.hero-bottom`, `.h-stat-num` y `.h-stat-lbl`, que ya no usaba nadie.
