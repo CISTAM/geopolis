@@ -183,9 +183,9 @@ y con eso puede facturar; la SpA sigue sin poder. Eso no mueve la separación de
 que se está administrando es qué actividad cuelga de cada sociedad, no bajo qué régimen declara
 la Ltda. Conviene confirmarlo igual con el contador antes de nombrar a la SpA en el sitio.
 
-**El sitio no se publica hasta que el usuario lo diga.** Queda listo y el PR #21
-("feat: separar las dos líneas en el sitio y limpiar el inicio", 15 commits, 22 archivos) queda
-abierto esperando; mezclarlo es lo que despliega.
+**Publicado el 31 de diciembre de 2026.** El usuario mezcló el PR #21 ("feat: separar las dos
+líneas en el sitio y limpiar el inicio", 15 commits, 22 archivos) a las 16:54 UTC, commit de
+mezcla `983cb0a`. Hasta entonces el sitio estuvo listo y sin publicar, por decisión suya.
 
 ## Pendiente del sitio (de antes, sigue abierto)
 

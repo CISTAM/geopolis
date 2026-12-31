@@ -4,6 +4,13 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.16.1] - 2026-12-31
+
+### Changed
+
+- **`PLAN.md` se pone al día.** Estaba cerrado en el paso 6 y no registraba nada de lo que vino después en el PR #21. Suma los pasos 7 a 11 —el catálogo, los productos e I+D+I, la sección nueva, la limpieza del inicio y el brochure con el avatar—, cada uno con cómo se comprobó; el paso que espera a la SpA pasa a ser el 12. La prueba del paso 4 queda marcada como superada, porque describía un pie de cinco columnas y un bloque de cifras que los pasos siguientes eliminaron.
+- Los pendientes del plan suman lo que salió a la luz en ese trabajo: el diálogo de los plugins no atrapa el foco, la columna "Plazo tipo" de `/consultoria` mezcla plazos con enlaces, "Soluciones basadas en IA" está en la grilla de servicios profesionales pero su página ya no se atribuye a la Ltda., el `<title>` y los `og:title` del inicio todavía atribuyen todo el sitio a la Ltda., la tarjeta de SITIC repite su propia sección, y queda anotado cómo devolver Metro IA.
+
 ## [0.16.0] - 2026-12-31
 
 ### Added
@@ -45,7 +52,6 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 - La bajada de I+D+I decía que el brazo tecnológico lleva el análisis territorial "desde el escritorio del geógrafo hasta el WhatsApp del vecino", y ese WhatsApp era Metro IA. Al ocultarlo quedaba prometiendo algo que ya no se muestra, así que ahora dice "hasta el celular en terreno", que es lo que hace trazo. El cambio va en el sitio y en el brochure, cuyo PDF se volvió a generar: tres páginas A4, sin "Metro IA" ni "WhatsApp" en su texto.
 - **"Plataformas y formación" pasa a sección propia, `#productos`.** Era un subtítulo dentro de la sección "Servicios especializados", así que en el esqueleto de la página los productos —que son de la otra línea— colgaban del título de la consultoría. El texto lo aclaraba; la estructura, no. Ahora es una sección al mismo nivel, con el mismo patrón que las otras dos: etiqueta, título a la izquierda y bajada a la derecha. Las cuatro tarjetas y sus textos no cambian. La bajada de Servicios dejaba de tener sentido donde estaba, porque anunciaba "Más abajo, las plataformas y la formación" desde dentro de la misma sección: ahora dice que las plataformas, la formación y la I+D+I van en las secciones siguientes. Se va la regla `.srv-sub`, que solo usaba ese subtítulo.
 - El menú suma "Productos" y la entrada "Plataforma" pasa a llamarse **"SITIC"**, que es el nombre del producto y es como ya lo nombran el pie y `trazo.html`. Evita además dos anclas casi iguales: la sección nueva es `#productos` y `#plataforma` sigue siendo la de SITIC, así que los cinco enlaces que apuntaban ahí —el menú, el botón del hero, el pie y dos de `trazo.html`— siguen válidos. El menú queda en diez entradas; verificado que entra a 1440, 1280 y 1100 px, y que bajo 900 px sigue pasando a hamburguesa.
-- **`PLAN.md` se pone al día.** Estaba cerrado en el paso 6 y no registraba nada de lo que vino después. Suma los pasos 7 a 11 —el catálogo, los productos e I+D+I, la sección nueva, la limpieza del inicio y el brochure con el avatar—, cada uno con cómo se comprobó; el paso que espera a la SpA pasa a ser el 12. La prueba del paso 4 queda marcada como superada, porque describía un pie de cinco columnas y un bloque de cifras que los pasos siguientes eliminaron. En los pendientes entran el diálogo de los plugins que no atrapa el foco, la columna "Plazo tipo" que mezcla plazos con enlaces, la ubicación de "Soluciones basadas en IA", el `<title>` del inicio que todavía atribuye todo el sitio a la Ltda., y cómo devolver Metro IA.
 
 ### Removed
 
@@ -258,6 +264,7 @@ No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de activida
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.16.1]: https://github.com/dannlebeau/geopolis/compare/v0.16.0...v0.16.1
 [0.16.0]: https://github.com/dannlebeau/geopolis/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/dannlebeau/geopolis/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/dannlebeau/geopolis/compare/v0.13.0...v0.14.0
