@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Prepara los datos del mapa del módulo de ejemplo de la Academia:
  * límite comunal y áreas verdes de Independencia (OpenStreetMap), más una grilla de

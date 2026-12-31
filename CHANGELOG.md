@@ -4,6 +4,17 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.16.2] - 2026-12-31
+
+### Added
+
+- **El README declara la autoría y la licencia.** La sección "Autoría y licencia" cierra el archivo: © 2026 Dann LeBeau, todos los derechos reservados, prohibido usar, copiar, modificar o distribuir sin autorización escrita, y protegido por la Ley N° 17.336 de Propiedad Intelectual. No reemplaza nada, porque el README no decía quién es el autor ni bajo qué condiciones se puede usar el código, y el repositorio es público y no tiene `LICENSE`: sin ese aviso, cualquiera podía suponer que el código estaba libre.
+- **Encabezado de copyright en los 57 archivos de código propio** del sitio: `© 2026 Dann LeBeau. Todos los derechos reservados.`, como comentario HTML en las 32 páginas (después del `<!DOCTYPE html>`, nunca antes) y como comentario de bloque en los 25 archivos de JavaScript y CSS. En los cinco scripts de Node va después del shebang, para que sigan siendo ejecutables. Entran también las páginas y los activos de `_licencias/`, que Jekyll no publica por empezar con guion bajo, pero que son código igual.
+
+Queda fuera, y a propósito, lo que no es código propio: el aviso de `geoia.html` del ejemplo adaptado de `geoia-bloom-huasco` (© 2025 Guillermo Fuentes Jaque, licencia MIT), que se conserva intacto dentro del bloque de código que se muestra; los datos que generan los scripts (`academia/demo/datos/independencia.json`, `visualizador/demo/data/`), el paquete SCORM `academia/demo/descargas/modulo-calor-scorm12.zip` y su `imsmanifest.xml`; y los archivos de configuración y de marca (`_config.yml`, `CNAME`, `robots.txt`, `ads.txt`, `sitemap.xml`, logos y PDF).
+
+Los pies de página no cambian: siguen diciendo "© 2026 Geopolis", "© 2026 Geopolis Consultores" o "© 2026 Sociedad de Profesionales Geopolis Consultores Limitada" según la línea a la que sirve cada página. El sitio lo publica la sociedad; el código lo escribió su autor, y los derechos patrimoniales todavía no se ceden.
+
 ## [0.16.1] - 2026-12-31
 
 ### Changed
@@ -264,6 +275,7 @@ No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de activida
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.16.2]: https://github.com/dannlebeau/geopolis/compare/v0.16.1...v0.16.2
 [0.16.1]: https://github.com/dannlebeau/geopolis/compare/v0.16.0...v0.16.1
 [0.16.0]: https://github.com/dannlebeau/geopolis/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/dannlebeau/geopolis/compare/v0.14.0...v0.15.0

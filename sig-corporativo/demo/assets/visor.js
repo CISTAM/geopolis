@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Visor del demo SIG Corporativo: un mismo mapa consume servicios ArcGIS REST y estándares OGC.
  *

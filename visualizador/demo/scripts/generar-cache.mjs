@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Guarda en data/overpass/ los datos de OpenStreetMap de las comunas de la demo, para que
  * el visualizador no dependa de que los servidores públicos de Overpass respondan

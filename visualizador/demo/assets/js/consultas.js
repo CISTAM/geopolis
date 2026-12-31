@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Consultas Overpass del visualizador. Las usan app.js (en el navegador) y
  * scripts/generar-cache.mjs (en Node), para que los datos guardados en data/overpass/

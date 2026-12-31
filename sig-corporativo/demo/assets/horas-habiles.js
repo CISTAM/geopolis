@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Cálculo de plazos en horas hábiles: lunes a viernes de 09:00 a 18:00, sin feriados nacionales.
  * Usa la hora local del navegador. Funciona en el navegador (window.HorasHabiles) y en Node (module.exports),

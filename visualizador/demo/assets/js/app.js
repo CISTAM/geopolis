@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 // ── TOKENS DE ACCESO ─────────────────────────────────────────────────────────
 // Cada token mapea a un cliente. comunas:null = acceso total (modo demo).
 // comunas: array de {region, provincia, comuna} para acceso restringido.

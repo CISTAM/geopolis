@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Prueba de las conversiones al formato compatible (assets/formatos.js), con datos fijos: no usa la red.
  * Uso (desde api-mapas/demo):  node scripts/probar-formatos.cjs

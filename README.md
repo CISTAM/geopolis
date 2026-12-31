@@ -120,3 +120,9 @@ Revisa que siga en tres páginas y que ninguna quede cortada antes de subirlo: l
 ## Contacto
 
 contacto@geopolis.cl · Chile
+
+## Autoría y licencia
+
+© 2026 Dann LeBeau. Todos los derechos reservados.
+Prohibido usar, copiar, modificar o distribuir sin autorización escrita.
+Protegido por la Ley N° 17.336 (Chile).

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Prueba del cálculo de horas hábiles de la mesa de soporte (assets/horas-habiles.js).
  * Uso (desde sig-corporativo/demo):  node scripts/probar-horas-habiles.cjs

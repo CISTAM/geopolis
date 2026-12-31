@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Guiones de las cápsulas del módulo. Cada escena tiene un ícono, un título, un texto
  * en pantalla y la locución (que también se usa como subtítulo, frase por frase).

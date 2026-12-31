@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Mesa de soporte del demo SIG Corporativo: bolsa de horas, plazos por prioridad en horas hábiles,
  * registro de horas e informe. Todo queda en el navegador (localStorage); no hay servidor.

@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Motor del módulo de ejemplo: navegación por pasos, avance guardado, cuestionarios,
  * cápsulas narradas, mapa de refugios de sombra, ejercicios y certificado.

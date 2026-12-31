@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /* Guardia de la zona local.
  *
  * Segunda barrera, no la primera: lo que mantiene esta carpeta fuera de producción es el
