@@ -75,15 +75,17 @@ node scripts/probar-formatos.cjs
 
 ## Brochure
 
-El PDF que se descarga desde Contacto (`assests/brochure-geopolis.pdf`) se genera desde `assests/brochure/brochure.html` (A4, dos páginas). Para actualizarlo, edita el HTML y vuelve a imprimirlo con Edge o Chrome sin interfaz (necesita red para las fuentes):
+El PDF que se descarga desde Contacto (`assests/brochure-geopolis.pdf`) se genera desde `assests/brochure/brochure.html` (A4, tres páginas: servicios profesionales, productos e I+D+I, equipo y contacto). Para actualizarlo, edita el HTML y vuelve a imprimirlo con Edge o Chrome sin interfaz. Necesita red para las fuentes y los logos se cargan por ruta relativa, así que conviene servirlo en local en vez de abrirlo con `file://`:
 
 ```bash
+python -m http.server 8000 --bind 127.0.0.1 &
 "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --no-pdf-header-footer \
-  --virtual-time-budget=10000 --print-to-pdf="$PWD/assests/brochure-geopolis.pdf" \
-  "file:///$PWD/assests/brochure/brochure.html"
+  --virtual-time-budget=15000 \
+  --print-to-pdf="$PWD/assests/brochure-geopolis.pdf" \
+  "http://127.0.0.1:8000/assests/brochure/brochure.html"
 ```
 
-Revisa que siga en dos páginas antes de subirlo.
+Revisa que siga en tres páginas y que ninguna quede cortada antes de subirlo: las páginas usan `overflow: hidden`, así que lo que sobra se recorta sin avisar.
 
 ## Secciones
 
@@ -91,8 +93,10 @@ Revisa que siga en dos páginas antes de subirlo.
 |---|---|
 | Hero | Partículas animadas, tagline, CTAs |
 | Nosotros | Propuesta de valor, stats acumulados |
-| Servicios | 6 cards con badges normativos |
+| Servicios | 9 cards de servicios profesionales con badges normativos |
+| Plataformas y formación | 4 cards: SITIC, Academia, API de Mapas y SIG Corporativo |
 | Plataforma | Visualizador geoespacial (en desarrollo) |
+| I+D+I | Plugins de QGIS, trazo, Camille, GEOIA y Metro IA |
 | Equipo | Tres socios con formación y experiencia real |
 | Contacto | Formulario + email |
 
@@ -105,7 +109,7 @@ Revisa que siga en dos páginas antes de subirlo.
 | PRRD | Ley 21.364 — Sistema Nacional PRRD |
 | PCE | Ley 21.364 — SNPRD |
 | Ordenamiento Territorial | LGUC DFL-458 · Ley 21.450 |
-| DIA / EIA | Ley 19.300 — Bases del Medio Ambiente |
+| Soluciones basadas en la Naturaleza | Ley 21.455 — Marco de Cambio Climático |
 
 ## Equipo
 

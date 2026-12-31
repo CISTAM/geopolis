@@ -5,7 +5,7 @@
 <title>Brochure Geopolis Consultores</title>
 <!--
   Fuente del brochure en PDF (assests/brochure-geopolis.pdf).
-  Es un documento para imprimir, no una página del sitio: tamaño A4, dos páginas.
+  Es un documento para imprimir, no una página del sitio: tamaño A4, tres páginas.
   Para regenerar el PDF, ver la sección "Brochure" del README.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,6 +48,7 @@
   h1 { font-size: 21pt; line-height: 1.15; font-weight: 700; margin-top: 6mm; }
   h1 em, h2 em { font-style: normal; color: var(--verde); }
   .bajada { margin-top: 2.5mm; font-size: 10pt; color: var(--suave); max-width: 172mm; }
+  .bajada strong { color: var(--tinta); font-weight: 600; }
   .seccion { margin-top: 6mm; margin-bottom: 3mm; font-size: 7.5pt; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); }
 
   /* Cifras */
@@ -67,22 +68,33 @@
   .tarjeta.nueva { background: #fff; border-color: #cfe7cf; }
   .demo { display: inline-block; margin-top: 1.8mm; font-size: 7pt; font-weight: 600; color: var(--verde); }
 
+  /* Productos: logo, estado y lista de plugins */
+  .cabeza { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 1.5mm; }
+  .cabeza img { width: 7mm; height: 7mm; border-radius: 1.8mm; flex: 0 0 7mm; }
+  .cabeza h3 { margin-bottom: 0; }
+  .estado { font-size: 6.8pt; font-weight: 600; letter-spacing: .04em; color: var(--suave); text-transform: lowercase; margin-bottom: 1mm; }
+  .estado.ok { color: var(--verde); }
+  .plugins { list-style: none; margin-top: 2mm; display: grid; gap: 1.8mm; }
+  .plugins li { display: flex; align-items: flex-start; gap: 2.2mm; font-size: 7.8pt; line-height: 1.4; }
+  .plugins img { width: 6mm; height: 6mm; border-radius: 1.5mm; flex: 0 0 6mm; margin-top: .3mm; }
+  .plugins b { color: var(--tinta); font-weight: 600; }
+
   /* Equipo */
-  .equipo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 5mm; }
-  .persona { border: 1px solid var(--borde); border-radius: 3mm; padding: 4.5mm 4mm; text-align: center; }
-  .avatar { width: 12mm; height: 12mm; border-radius: 50%; border: 1.2px solid var(--verde); background: var(--verde-fondo); color: var(--verde); font: 600 9pt 'Space Grotesk', sans-serif; display: flex; align-items: center; justify-content: center; margin: 0 auto 3mm; }
+  .equipo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 4mm; }
+  .persona { border: 1px solid var(--borde); border-radius: 3mm; padding: 4mm; text-align: center; }
+  .avatar { width: 12mm; height: 12mm; border-radius: 50%; border: 1.2px solid var(--verde); background: var(--verde-fondo); color: var(--verde); font: 600 9pt 'Space Grotesk', sans-serif; display: flex; align-items: center; justify-content: center; margin: 0 auto 2.5mm; }
   .persona h3 { font-size: 10pt; font-weight: 600; }
   .rol { font-size: 7.8pt; font-weight: 600; color: var(--verde); margin: 1mm 0 2mm; line-height: 1.35; }
   .persona p { font-size: 7.8pt; line-height: 1.45; }
 
   /* Demos */
-  .demos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3.5mm; }
+  .demos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.5mm; }
   .demos .tarjeta { background: #fff; }
   .etiqueta { display: inline-block; font-size: 6.8pt; font-weight: 600; color: var(--verde); background: var(--verde-fondo); border-radius: 10mm; padding: .6mm 2.5mm; margin-bottom: 1.5mm; }
-  .url { display: block; text-decoration: none; margin-top: 1.5mm; font-size: 7.8pt; font-weight: 600; color: var(--tinta); }
+  .url { display: block; text-decoration: none; margin-top: 1.5mm; font-size: 7.6pt; font-weight: 600; color: var(--tinta); }
 
   /* Contacto */
-  .contacto { margin-top: 6mm; background: var(--oscuro); color: #c3cede; border-radius: 4mm; padding: 8mm 9mm; display: grid; grid-template-columns: 1.3fr 1fr; gap: 8mm; align-items: center; }
+  .contacto { margin-top: 5mm; background: var(--oscuro); color: #c3cede; border-radius: 4mm; padding: 7mm 9mm; display: grid; grid-template-columns: 1.3fr 1fr; gap: 8mm; align-items: center; }
   .contacto h2 { color: #fff; font-size: 15pt; line-height: 1.2; }
   .contacto h2 em { color: var(--verde-claro); }
   .contacto p { margin-top: 2.5mm; font-size: 8.6pt; }
@@ -95,7 +107,7 @@
 </head>
 <body>
 
-<!-- ══════════ Página 1: servicios ══════════ -->
+<!-- ══════════ Página 1: servicios profesionales ══════════ -->
 <section class="pagina">
   <header class="cabecera">
     <div class="marca">
@@ -115,13 +127,14 @@
 
   <div class="cifras">
     <div class="cifra"><div class="num">20+</div><p>Años de experiencia acumulada</p></div>
-    <div class="cifra"><div class="num">6</div><p>Áreas de especialización</p></div>
+    <div class="cifra"><div class="num">9</div><p>Áreas de especialización</p></div>
     <div class="cifra"><div class="num">6+</div><p>Regiones donde hemos operado</p></div>
     <div class="cifra"><div class="num">100%</div><p>Comprometidos con el territorio</p></div>
   </div>
 
-  <div class="seccion">Servicios especializados</div>
-  <div class="grilla g3">
+  <div class="seccion">Servicios profesionales</div>
+  <p class="bajada" style="margin-top:-1mm;font-size:8.6pt">Estudios e instrumentos que prestan personalmente los socios geógrafos.</p>
+  <div class="grilla g3" style="margin-top:3.5mm">
     <div class="tarjeta">
       <h3>Formulación de Proyectos</h3>
       <p>Formulación y evaluación de proyectos sociales y privados con enfoque territorial. Estudios de preinversión y propuestas para financiamiento público y privado.</p>
@@ -142,6 +155,11 @@
       <p>Instrumentos de Planificación Territorial: Planes Reguladores Comunales, Seccionales y capacidad de acogida.</p>
     </div>
     <div class="tarjeta">
+      <div class="ley">Ley 21.455 · Cambio Climático</div>
+      <h3>Soluciones basadas en la Naturaleza</h3>
+      <p>Diagnóstico y priorización de infraestructura verde, azul y gris: dónde conviene intervenir, con qué solución y qué se espera que rinda. El diseño de obra se externaliza.</p>
+    </div>
+    <div class="tarjeta">
       <h3>Catastro de Arbolado Urbano</h3>
       <p>Identificación, medición y diagnóstico del arbolado en espacio público, con visión computacional para reducir el tiempo de terreno.</p>
     </div>
@@ -153,10 +171,39 @@
       <h3>Teledetección &amp; Drones</h3>
       <p>Imágenes satelitales y vuelos con drones para monitoreo ambiental, ortomosaicos y modelos digitales de terreno.</p>
     </div>
+    <div class="tarjeta">
+      <h3>Soluciones basadas en IA</h3>
+      <p>Machine learning sobre imagen, gemelos digitales y automatización de catastros y reportes, con revisión profesional de toda salida de un modelo.</p>
+    </div>
   </div>
 
+  <footer class="pie">
+    <div><strong>Geopolis Consultores</strong> — Consultoría geoespacial para Chile y Latinoamérica</div>
+    <div>www.geopolis.cl</div>
+  </footer>
+</section>
+
+<!-- ══════════ Página 2: productos y I+D+I ══════════ -->
+<section class="pagina">
+  <header class="cabecera">
+    <div class="marca">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <polygon points="20,2 36,11 36,29 20,38 4,29 4,11" stroke="#2f9e3a" stroke-width="1.5"/>
+        <path d="M6,20 Q20,14 34,20" stroke="#2f9e3a" stroke-width=".8" opacity=".45"/>
+        <path d="M20,4 Q24.5,20 20,36" stroke="#2f9e3a" stroke-width=".8" opacity=".45"/>
+        <circle cx="20" cy="20" r="2.8" fill="#2f9e3a"/>
+      </svg>
+      <span>Geo<em>polis</em> Consultores</span>
+    </div>
+    <div class="lema">GEOGRAFÍA · TERRITORIO · TECNOLOGÍA</div>
+  </header>
+
+  <h1>Productos propios,<br><em>no solo estudios</em></h1>
+  <p class="bajada">Nuestro brazo tecnológico lleva el análisis territorial desde el escritorio del geógrafo hasta el WhatsApp del vecino. Se contratan y se facturan por separado de los servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.</p>
+
   <div class="seccion">Plataformas y formación</div>
-  <div class="grilla g4">
+  <p class="bajada" style="margin-top:-1mm;font-size:8.6pt">Productos con su propia contratación, separados del encargo profesional.</p>
+  <div class="grilla g4" style="margin-top:3.5mm">
     <div class="tarjeta nueva">
       <h3>Geoportal SITIC</h3>
       <p>Nuestro geoportal para explorar, analizar y compartir capas geográficas. Desarrollo a medida de plataformas SIG web.</p>
@@ -175,13 +222,48 @@
     </div>
   </div>
 
+  <div class="seccion">I+D+I Geopolis</div>
+  <div class="grilla g3">
+    <div class="tarjeta nueva">
+      <div class="ley">Código abierto · plugins para QGIS</div>
+      <h3>Plugins para QGIS</h3>
+      <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo.</p>
+      <ul class="plugins">
+        <li><img src="../nomade/nomade-logo.svg" alt=""><span><b>Territorio Nomade</b> · disponible<br>Tu comuna, provincia o región recortada y al día, lista para analizar.</span></li>
+        <li><img src="../atalaya/atalaya-logo.svg" alt=""><span><b>Atalaya</b> · en prueba<br>Amenazas, población expuesta según el Censo 2024 y minutos de evacuación.</span></li>
+        <li><img src="../econometria/econometria-logo.svg" alt=""><span><b>Econometría</b> · en desarrollo<br>Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional.</span></li>
+      </ul>
+    </div>
+    <div class="tarjeta nueva">
+      <div class="cabeza"><img src="../trazo/trazo-icono.svg" alt=""><h3>trazo</h3></div>
+      <div class="estado">en prueba · app de terreno</div>
+      <p>Nuestra app para levantar datos en terreno: se dibujan puntos, líneas y áreas sobre el mapa con el dedo y sale un GeoJSON listo para QGIS, ArcGIS o SITIC. Funciona completa sin señal y se instala en el celular o la tablet.</p>
+      <a class="url" href="https://trazo.geopolis.cl">trazo.geopolis.cl</a>
+    </div>
+    <div class="tarjeta nueva">
+      <div class="cabeza"><img src="../camille/camille-logo.svg" alt=""><h3>Camille · por Geopolis</h3></div>
+      <div class="estado">en desarrollo</div>
+      <p>Nuestra inteligencia territorial: el motor que lee el territorio como lo leería un geógrafo. Cruza los datos públicos de un lugar, los pone en contexto y dice dónde hay que mirar y por qué. Lleva el nombre de Camille Vallaux.</p>
+    </div>
+    <div class="tarjeta nueva">
+      <div class="estado">en exploración</div>
+      <h3>GEOIA</h3>
+      <p>Inteligencia artificial sobre imágenes satelitales para reconocer cuerpos de agua, vegetación y floraciones, y detectar cambios en el territorio a lo largo del tiempo.</p>
+    </div>
+    <div class="tarjeta nueva">
+      <div class="estado">en diseño</div>
+      <h3>Metro IA por WhatsApp</h3>
+      <p>A los pasajeros les indica la estación más cercana, cómo llegar y qué hay alrededor. A municipios y planificadores les responde consultas de geoanálisis.</p>
+    </div>
+  </div>
+
   <footer class="pie">
     <div><strong>Geopolis Consultores</strong> — Consultoría geoespacial para Chile y Latinoamérica</div>
     <div>www.geopolis.cl</div>
   </footer>
 </section>
 
-<!-- ══════════ Página 2: equipo, demos y contacto ══════════ -->
+<!-- ══════════ Página 3: equipo, demos y contacto ══════════ -->
 <section class="pagina">
   <header class="cabecera">
     <div class="marca">
@@ -223,27 +305,27 @@
   <div class="seccion">Pruébalo en línea</div>
   <div class="demos">
     <div class="tarjeta">
-      <span class="etiqueta">● SITIC · En desarrollo</span>
+      <span class="etiqueta">● SITIC</span>
       <h3>Riesgo de incendio</h3>
-      <p>Análisis forestal y urbano por comuna, construido sobre el motor de SITIC.</p>
+      <p>Análisis forestal y urbano por comuna, sobre el motor de SITIC.</p>
       <a class="url" href="https://www.geopolis.cl/visualizador/demo/">geopolis.cl/visualizador/demo</a>
     </div>
     <div class="tarjeta">
       <span class="etiqueta">Academia</span>
-      <h3>Módulo "El calor en tu barrio"</h3>
-      <p>Curso completo con quiz, mapa de sombra del barrio, certificado y paquete SCORM descargable.</p>
+      <h3>"El calor en tu barrio"</h3>
+      <p>Curso completo con quiz, mapa de sombra, certificado y paquete SCORM.</p>
       <a class="url" href="https://www.geopolis.cl/academia/demo/">geopolis.cl/academia/demo</a>
     </div>
     <div class="tarjeta">
       <span class="etiqueta">API de Mapas</span>
       <h3>Playground de mapas</h3>
-      <p>Geocodificación de direcciones de Chile, rutas en auto, a pie y en bicicleta, y matriz de tiempos.</p>
+      <p>Geocodificación de direcciones de Chile, rutas y matriz de tiempos.</p>
       <a class="url" href="https://www.geopolis.cl/api-mapas/demo/">geopolis.cl/api-mapas/demo</a>
     </div>
     <div class="tarjeta">
       <span class="etiqueta">SIG Corporativo</span>
-      <h3>Visor ArcGIS + OGC y mesa de soporte</h3>
-      <p>Servicios ArcGIS REST y OGC en un mismo mapa, y una mesa de soporte con bolsa de horas y plazos.</p>
+      <h3>Visor y mesa de soporte</h3>
+      <p>Servicios ArcGIS REST y OGC en un mapa, con bolsa de horas y plazos.</p>
       <a class="url" href="https://www.geopolis.cl/sig-corporativo/demo/">geopolis.cl/sig-corporativo/demo</a>
     </div>
   </div>
