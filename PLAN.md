@@ -101,6 +101,9 @@ emitir factura: es una línea por página.
    - Prueba: pie renderizado aparte en Chrome (las secciones aparecen con scroll, así que la
      captura de la página entera sale en blanco): cinco columnas, las dos líneas separadas.
      Bloque de cifras renderizado aparte: tres tarjetas, la de socios cruzando el ancho.
+   - Superado por los pasos 8 y 10: el pie quedó en tres columnas y el bloque de cifras se fue
+     entero, porque la tarjeta que cruzaba el ancho era el mismo hueco que ya se había sacado
+     del hero.
 5. [x] SITIC pasa a **pilotaje institucional** en los tres lugares donde aparecía como producto
    con lanzamiento próximo: la tarjeta de plataformas, la insignia de su sección y el pie del
    mockup. No se tocó su ficha de `_licencias/`, que sigue oculta.
@@ -110,7 +113,64 @@ emitir factura: es una línea por página.
      resultados, salvo `voluntariado.html`, que dice que no cobra honorarios y no habla de
      régimen tributario. Las menciones a factura afecta a IVA viven solo en `_licencias/`, que
      no se publica.
-7. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
+7. [x] El catálogo dice lo que de verdad se hace. **DIA / EIA sale del sitio**, por decisión del
+   usuario: es lo que menos se va a hacer. Se va su tarjeta, su fila en `/consultoria`, su opción
+   en los dos formularios, su `Offer` del JSON-LD, su enlace del pie, las menciones en
+   descripción, `keywords`, Open Graph y Twitter, la Ley 19.300 de `acerca-de` y su tarjeta del
+   brochure. **PRRD y PCE quedan en una tarjeta**, porque las pide la misma Ley 21.364 y se
+   contratan juntas; en la tabla de `/consultoria` siguen separadas, donde cada fila declara su
+   problema y su entregable. Las seis celdas `[COMPLETAR]` de "Plazo tipo" pasan a "A definir por
+   tipo de proyecto".
+   - Prueba: `grep` de "DIA", "19.300", "SEIA" y "COMPLETAR" en las páginas públicas y en el
+     brochure: cero. La grilla de servicios queda en nueve tarjetas, tres filas parejas.
+
+8. [x] Productos e I+D+I con su propia forma. **Los tres plugins de QGIS en una tarjeta**
+   (Territorio Nomade, Atalaya y Econometría), cada uno con su logo y su estado, y la descripción
+   larga en un diálogo. **Camille entra** como "Camille · por Geopolis", con símbolo propio, en
+   desarrollo y sin enlace porque `camille.geopolis.cl` no responde. **Metro IA queda oculto**,
+   por decisión del usuario: no se borra, va comentado en el sitio y en el brochure con cómo
+   devolverlo. Con eso I+D+I pasa de cinco tarjetas a cuatro y la grilla a dos columnas, para que
+   se vean dos y dos.
+   - Prueba: el diálogo cierra con la X, con Escape y tocando fuera, devuelve el foco al botón que
+     lo abrió y bloquea el scroll del fondo. I+D+I renderizada aparte antes y después: con cuatro
+     tarjetas en tres columnas una quedaba sola; en dos columnas quedan parejas.
+   - No se publica el piloto de Camille en Quinta Normal ni el análisis de PLADECO y SNI: es
+     trabajo interno.
+
+9. [x] "Plataformas y formación" pasa a **sección propia, `#productos`**. Era un subtítulo dentro
+   de "Servicios especializados", así que en el esqueleto de la página los productos colgaban del
+   título de la consultoría: el texto lo aclaraba, la estructura no. El menú suma "Productos" y
+   "Plataforma" pasa a llamarse "SITIC"; `#plataforma` no se movió, así que los cinco enlaces que
+   apuntaban ahí siguen válidos.
+   - Prueba: las ocho anclas del menú tienen su sección y ninguna sección queda sin entrada salvo
+     el hero. Menú capturado a 1440, 1280 y 1100 px: entra en los tres, y bajo 900 px sigue
+     pasando a hamburguesa.
+
+10. [x] El inicio deja de repetirse. **El pie baja de 18 enlaces a 15 y de cinco columnas a
+    tres**: la columna "Consultoría" llevaba cuatro nombres distintos al mismo ancla
+    `#servicios`; "Empresa" se va entera, porque sus cuatro enlaces eran las mismas anclas del
+    menú de arriba; "Contacto" se va y su contenido pasa al bloque de marca; "Tecnología" se parte
+    en "I+D+I" y "Plataformas y formación", y entra GEOIA, que tenía página y no se alcanzaba
+    desde el pie. **El bloque de cifras de Nosotros se va entero**, con la animación del contador
+    y sus reglas. Los íconos de Instagram y de X, que apuntaban a `#`, se van: no hay cuentas.
+    - Prueba: los 14 destinos del pie responden 200; `grep` de `stats-grid`, `stat-card`,
+      `data-target`, `counterObs`, `nos-grid` y `srv-sub`: cero.
+
+11. [x] **El brochure vuelve a decir lo mismo que el sitio** y pasa a tres páginas: servicios
+    profesionales; productos e I+D+I; equipo, demos y contacto. Dos páginas ya no daban — medido
+    en el navegador, la primera se pasaba 51 px y la segunda 162 px, y `.pagina` tiene
+    `overflow: hidden`, así que recortaba en silencio. `assests/brochure-geopolis.pdf`
+    regenerado. Se suma `assests/geopolis-labs/`, el avatar de la organización en GitHub: el
+    vector y el PNG de 512×512 que es el que se sube, a sangre porque GitHub recorta el avatar por
+    su cuenta. No se usa en el sitio.
+    - Prueba: PDF verificado con `pypdf`: 3 páginas de 209,9 × 297,0 mm, sin "DIA", "19.300",
+      "SEIA", "100%", "Metro IA" ni "WhatsApp". Avatar revisado a 260, 96, 40 y 20 px y sobre
+      fondo oscuro; esquina del PNG comprobada con Pillow, no es blanca.
+    - Para regenerarlo hay que **servir en local** (`python -m http.server 8000 --bind 127.0.0.1`)
+      e imprimir desde `http://127.0.0.1:8000/...`: con `file://` los logos por ruta relativa no
+      cargan y Edge falla con `ERR_FILE_NOT_FOUND`.
+
+12. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
    abogado la redacción de términos y privacidad junto con `terminos-licencia.html`.
 
 Decisiones del usuario (31 de diciembre de 2026): la autoría de la línea de tecnología va como
@@ -123,8 +183,9 @@ y con eso puede facturar; la SpA sigue sin poder. Eso no mueve la separación de
 que se está administrando es qué actividad cuelga de cada sociedad, no bajo qué régimen declara
 la Ltda. Conviene confirmarlo igual con el contador antes de nombrar a la SpA en el sitio.
 
-**El sitio no se publica hasta que el usuario lo diga.** Queda listo y el PR #21 queda abierto
-esperando; mezclarlo es lo que despliega.
+**Publicado el 31 de diciembre de 2026.** El usuario mezcló el PR #21 ("feat: separar las dos
+líneas en el sitio y limpiar el inicio", 15 commits, 22 archivos) a las 16:54 UTC, commit de
+mezcla `983cb0a`. Hasta entonces el sitio estuvo listo y sin publicar, por decisión suya.
 
 ## Pendiente del sitio (de antes, sigue abierto)
 
@@ -138,3 +199,18 @@ esperando; mezclarlo es lo que despliega.
   (pasos 2 y 3 del plan anterior, sin empezar).
 - Revisar la Estrategia de Ciudades Verdes, la Ley 21.600 (SBAP) y el Plan Nacional de
   Restauración de Paisajes 2021-2030 antes de afinar los argumentos de la página de SbN.
+- **El diálogo de los plugins no atrapa el foco**: cierra bien con Escape y devuelve el foco al
+  botón que lo abrió, pero tabulando se sale al contenido de atrás. Falta acotar el ciclo.
+- La columna "Plazo tipo" de `/consultoria` mezcla plazos con enlaces de "ver más": cuatro de sus
+  diez filas no declaran un plazo sino que llevan a otra página.
+- "Soluciones basadas en IA" está en la grilla de servicios profesionales, pero su página es una
+  de las ocho que dejaron de atribuirse a la Ltda. Hay que decidir si baja al bloque de productos
+  o si la página vuelve a la consultoría.
+- El `<title>` y los `og:title` / `twitter:title` del inicio siguen diciendo "Geopolis Consultores
+  | Consultora Territorial, Ambiental y de Riesgos en Chile", que atribuye todo el sitio a la
+  Ltda. Las otras ocho páginas ya se corrigieron; el inicio no.
+- La tarjeta de SITIC vive en la sección "Plataformas y formación" y su sección grande viene justo
+  después: es repetición, pero ya era así antes de este cambio.
+- **Metro IA está oculto, no borrado.** Si el proyecto avanza, se devuelve quitando el comentario
+  en `index.html` y en `assests/brochure/brochure.html`, y la grilla de I+D+I vuelve a tres
+  columnas (`srv-grid`, sin `srv-grid-2`).
