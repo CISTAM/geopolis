@@ -13,6 +13,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 - El pie legal del inicio ya no dice solo que las plataformas se contratan por separado: dice que los productos, las plataformas, la formación y los desarrollos de I+D+I **no los presta** la Ltda. La bajada de I+D+I aclara que son productos, no estudios.
 - `terminos-sitio.html` suma un párrafo con que no todo lo descrito en el sitio lo presta la misma sociedad.
 - `privacidad.html` aclara que la Ltda. es la responsable de los datos recogidos en el sitio, incluidas las consultas por productos, y que si una consulta se deriva a otra sociedad se avisa antes.
+- **El pie se acorta a dos renglones, uno por línea.** El copyright del inicio decía "© 2026 Geopolis Consultores · Todos los derechos reservados" y ahora dice "© 2026 Geopolis". El párrafo legal pasa a "Consultoría · Sociedad de Profesionales Geopolis Consultores Limitada, RUT 78.307.503-2" y "Tecnología · productos, plataformas y formación, que se contratan y se facturan por separado": se va el detalle de boleta de honorarios y factura exenta, que no le sirve a quien lee el sitio. En las ocho páginas de producto la nota queda en un renglón: "Tecnología · se contrata y se factura por separado de la consultoría".
 
 No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de actividades no puede facturar, y anunciarla no reduce el riesgo que se está administrando. Nombrarla será una línea por página.
 
