@@ -104,13 +104,27 @@ emitir factura: es una línea por página.
 5. [x] SITIC pasa a **pilotaje institucional** en los tres lugares donde aparecía como producto
    con lanzamiento próximo: la tarjeta de plataformas, la insignia de su sección y el pie del
    mockup. No se tocó su ficha de `_licencias/`, que sigue oculta.
-6. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
+6. [x] El sitio publicado no afirma nada sobre el documento tributario de la Ltda. Se revisó
+   porque desde el 1 de enero de 2027 la Ltda. pasa a primera categoría y factura.
+   - Prueba: `grep` de "exent", "boleta", "honorarios" e "IVA" en las 17 páginas públicas: cero
+     resultados, salvo `voluntariado.html`, que dice que no cobra honorarios y no habla de
+     régimen tributario. Las menciones a factura afecta a IVA viven solo en `_licencias/`, que
+     no se publica.
+7. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
    abogado la redacción de términos y privacidad junto con `terminos-licencia.html`.
 
 Decisiones del usuario (31 de diciembre de 2026): la autoría de la línea de tecnología va como
 **"Desarrollada por Dann LeBeau"**; la SpA no se nombra todavía; el sitio se deja listo para
 publicar, pero **no se publica ahora**; y el rediseño grande (menú nuevo, `/productos`, planes y
 precios por producto, SEO y schema) queda fuera de este cambio.
+
+**Lo que cambia el 1 de enero de 2027 es la Ltda., no la SpA.** La Ltda. pasa a primera categoría
+y con eso puede facturar; la SpA sigue sin poder. Eso no mueve la separación de este cambio: lo
+que se está administrando es qué actividad cuelga de cada sociedad, no bajo qué régimen declara
+la Ltda. Conviene confirmarlo igual con el contador antes de nombrar a la SpA en el sitio.
+
+**El sitio no se publica hasta que el usuario lo diga.** Queda listo y el PR #21 queda abierto
+esperando; mezclarlo es lo que despliega.
 
 ## Pendiente del sitio (de antes, sigue abierto)
 

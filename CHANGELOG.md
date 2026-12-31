@@ -26,7 +26,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 - El bloque de cifras del hero, que después de sacar las de relleno quedaba con un solo dato suelto y un hueco debajo. Con él se van las reglas `.hero-bottom`, `.h-stat-num` y `.h-stat-lbl`, que ya no usaba nadie.
 - La bajada de la sección Equipo, que repetía el título ("Tres geógrafos") y adelantaba en una línea las universidades y la experiencia que cada ficha del equipo ya detalla.
 
-No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de actividades no puede facturar, y anunciarla no reduce el riesgo que se está administrando. Nombrarla será una línea por página.
+No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de actividades no puede facturar, y anunciarla no reduce el riesgo que se está administrando. Nombrarla será una línea por página. Lo que cambia el 1 de enero de 2027 es la Ltda., que pasa a primera categoría y con eso puede facturar; ninguna página publicada afirma nada sobre su documento tributario, así que ese cambio no deja texto falso en el sitio.
 
 ## [0.15.0] - 2026-12-31
 
