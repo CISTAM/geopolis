@@ -61,6 +61,7 @@
   .grilla { display: grid; gap: 3.5mm; }
   .g3 { grid-template-columns: repeat(3, 1fr); }
   .g4 { grid-template-columns: repeat(4, 1fr); }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
   .tarjeta { border: 1px solid var(--borde); background: var(--tarjeta); border-radius: 3mm; padding: 3.5mm 4mm; }
   .tarjeta h3 { font-size: 10pt; font-weight: 600; margin-bottom: 1.2mm; line-height: 1.25; }
   .tarjeta p { font-size: 8pt; line-height: 1.45; }
@@ -198,7 +199,7 @@
   </header>
 
   <h1>Productos propios,<br><em>no solo estudios</em></h1>
-  <p class="bajada">Nuestro brazo tecnológico lleva el análisis territorial desde el escritorio del geógrafo hasta el WhatsApp del vecino. Se contratan y se facturan por separado de los servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.</p>
+  <p class="bajada">Nuestro brazo tecnológico lleva el análisis territorial desde el escritorio del geógrafo hasta el celular en terreno. Se contratan y se facturan por separado de los servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.</p>
 
   <div class="seccion">Plataformas y formación</div>
   <p class="bajada" style="margin-top:-1mm;font-size:8.6pt">Productos con su propia contratación, separados del encargo profesional.</p>
@@ -222,7 +223,7 @@
   </div>
 
   <div class="seccion">I+D+I Geopolis</div>
-  <div class="grilla g3">
+  <div class="grilla g2">
     <div class="tarjeta nueva">
       <div class="ley">Código abierto · plugins para QGIS</div>
       <h3>Plugins para QGIS</h3>
@@ -249,11 +250,14 @@
       <h3>GEOIA</h3>
       <p>Inteligencia artificial sobre imágenes satelitales para reconocer cuerpos de agua, vegetación y floraciones, y detectar cambios en el territorio a lo largo del tiempo.</p>
     </div>
+    <!-- Metro IA: oculto por ahora, para que la grilla quede pareja.
+         Para devolverlo, borrar esta línea de apertura y la de cierre de abajo.
     <div class="tarjeta nueva">
       <div class="estado">en diseño</div>
       <h3>Metro IA por WhatsApp</h3>
       <p>A los pasajeros les indica la estación más cercana, cómo llegar y qué hay alrededor. A municipios y planificadores les responde consultas de geoanálisis.</p>
     </div>
+    -->
   </div>
 
   <footer class="pie">

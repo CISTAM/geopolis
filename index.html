@@ -218,6 +218,7 @@
         .srv-more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.1rem;font-size:.8rem;font-weight:600;color:var(--cyan);text-decoration:none;position:relative;z-index:1}
         .srv-more i{font-size:.72rem;transition:transform .25s}
         .srv-grid-4{grid-template-columns:repeat(4,1fr)}
+        .srv-grid-2{grid-template-columns:repeat(2,1fr)}
         .srv-sub{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600;color:var(--text);margin:3.5rem 0 1.4rem}
         .srv-more:hover i{transform:translateX(3px)}
         .srv-ico.logo{background:none;padding:0}
@@ -334,13 +335,13 @@
             .plat-grid,.contact-grid{grid-template-columns:1fr}
             .nos-feats{grid-template-columns:1fr}
             .srv-hdr{grid-template-columns:1fr}
-            .srv-grid,.srv-grid-4{grid-template-columns:1fr 1fr}
+            .srv-grid,.srv-grid-4,.srv-grid-2{grid-template-columns:1fr 1fr}
             .team-grid{grid-template-columns:1fr 1fr}
             .footer-top{grid-template-columns:1fr 1fr}
             section{padding:5rem 1.5rem}
         }
         @media(max-width:580px){
-            .srv-grid,.srv-grid-4,.team-grid{grid-template-columns:1fr}
+            .srv-grid,.srv-grid-4,.srv-grid-2,.team-grid{grid-template-columns:1fr}
             .form-row{grid-template-columns:1fr}
             .footer-top{grid-template-columns:1fr}
             .footer-bot{flex-direction:column;gap:.4rem;text-align:center}
@@ -725,12 +726,12 @@
             </div>
             <p class="sdesc reveal d1">
                 Nuestro brazo tecnológico: productos propios que llevan el análisis territorial
-                a quien lo necesita, desde el escritorio del geógrafo hasta el WhatsApp del vecino.
+                a quien lo necesita, desde el escritorio del geógrafo hasta el celular en terreno.
                 Son productos, no estudios: se contratan y se facturan por separado de los
                 servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.
             </p>
         </div>
-        <div class="srv-grid">
+        <div class="srv-grid srv-grid-2">
 
             <!-- Plugins para QGIS -->
             <div class="srv-card c-green reveal">
@@ -807,7 +808,8 @@
                 </div>
             </div>
 
-            <!-- Chatbot Metro IA -->
+            <!-- Chatbot Metro IA: oculto por ahora, para que la grilla quede pareja.
+                 Para devolverlo, borrar esta línea de apertura y la de cierre de abajo.
             <div class="srv-card c-cyan reveal d4">
                 <div class="srv-ico cyan"><i class="fab fa-whatsapp"></i></div>
                 <div class="law-ref cyan">En diseño</div>
@@ -817,6 +819,7 @@
                     <span class="tag">WhatsApp</span><span class="tag">IA</span><span class="tag">Metro</span><span class="tag">Geoanálisis</span>
                 </div>
             </div>
+            -->
 
         </div>
     </div>
