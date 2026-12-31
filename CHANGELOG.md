@@ -4,6 +4,18 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.16.0] - 2026-12-31
+
+### Changed
+
+- **El sitio deja de atribuir a la Ltda. los productos y la I+D+I.** La página sirve a las dos líneas de Geopolis, así que la vitrina de productos y de investigación se queda publicada, pero sin colgar del RUT de la sociedad de profesionales: `territorio-nomade`, `atalaya`, `geoia`, `trazo`, `soluciones-ia`, `api-mapas`, `academia` y `sig-corporativo` cierran su `<title>` con "| Geopolis" en vez de "| Geopolis Consultores", y su pie dice "© 2026 Geopolis".
+- Esas ocho páginas suman en el pie la nota de que su licencia o suscripción se contrata y se factura por separado de los servicios profesionales de Sociedad de Profesionales Geopolis Consultores Limitada, RUT 78.307.503-2. En `soluciones-ia` la nota habla del desarrollo de software, modelos y automatizaciones, que es lo que ahí se ofrece.
+- El pie legal del inicio ya no dice solo que las plataformas se contratan por separado: dice que los productos, las plataformas, la formación y los desarrollos de I+D+I **no los presta** la Ltda. La bajada de I+D+I aclara que son productos, no estudios.
+- `terminos-sitio.html` suma un párrafo con que no todo lo descrito en el sitio lo presta la misma sociedad.
+- `privacidad.html` aclara que la Ltda. es la responsable de los datos recogidos en el sitio, incluidas las consultas por productos, y que si una consulta se deriva a otra sociedad se avisa antes.
+
+No se nombra todavía a Geopolis SpA: mientras no tenga RUT e inicio de actividades no puede facturar, y anunciarla no reduce el riesgo que se está administrando. Nombrarla será una línea por página.
+
 ## [0.15.0] - 2026-12-31
 
 ### Added
@@ -206,6 +218,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.16.0]: https://github.com/dannlebeau/geopolis/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/dannlebeau/geopolis/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/dannlebeau/geopolis/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/dannlebeau/geopolis/compare/v0.12.0...v0.13.0

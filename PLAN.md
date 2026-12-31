@@ -43,8 +43,10 @@ El sitio se publica con el build **legacy (Jekyll)** de GitHub Pages desde `main
 5. [x] Páginas legales públicas: `terminos-sitio.html` nuevo y `privacidad.html` actualizado con
    la Ley 21.719 (rige el 15 de octubre de 2027, por la Ley 21.855) y los plazos de respuesta.
    - Prueba: abrir ambas, revisar enlaces y fechas.
-6. [ ] Verificación en producción, **después** de que el PR se mezcle: `curl -I` sobre
+6. [x] Verificación en producción, **después** de que el PR se mezcle: `curl -I` sobre
    `https://www.geopolis.cl/_licencias/` y sobre una ficha debe devolver 404.
+   - Hecho el 2026-12-31, con el PR #20 ya mezclado: `/_licencias/` y `/_licencias/sitic.html`
+     devuelven **404**, y `/consultoria.html` y `/terminos-sitio.html` devuelven **200**.
    - No se puede probar antes: el build de Jekyll solo corre al publicar `main`, y en este equipo
      no hay Ruby ni contenedores para reproducirlo.
 
@@ -65,6 +67,34 @@ Cambia todo el modelo y no se decide escribiendo HTML:
   más usuarios adicionales. Las tablas quedan con las dos columnas para que cualquiera calce.
 - **Nomade** por usuario nombrado con renovación anual; falta definir el traslado de equipo.
 - **API de Mapas** por peticiones/mes; falta el tramo gratuito y el rate limit por plan.
+
+## Atribución por sociedad (decidido el 2026-12-31)
+
+El sitio **sirve a las dos sociedades**: no se saca del sitio la vitrina de productos ni la de
+I+D+I. Lo que se corrige es que el sitio declaraba a la Ltda. como proveedora de todo lo
+publicado: el pie de cada página decía "© 2026 Geopolis Consultores", los `<title>` terminaban en
+"| Geopolis Consultores" y los términos y la privacidad nombraban solo a la Ltda.
+
+Se eligió **no nombrar todavía a Geopolis SpA**: mientras no tenga RUT e inicio de actividades no
+puede facturar, y anunciarla no reduce el riesgo que se está administrando (que el SII lea a la
+Ltda. como sociedad comercial). Se despega la atribución ahora y se nombra a la SpA cuando pueda
+emitir factura: es una línea por página.
+
+1. [x] Las ocho páginas de productos e I+D+I (`territorio-nomade`, `atalaya`, `geoia`, `trazo`,
+   `soluciones-ia`, `api-mapas`, `academia`, `sig-corporativo`) dejan de atribuirse a la Ltda.:
+   `<title>` termina en "| Geopolis", el pie dice "© 2026 Geopolis" y suma la nota de que la
+   licencia o suscripción se contrata y factura por separado de los servicios profesionales.
+   - Prueba: `python -m http.server`, las ocho páginas responden 200, el único lugar donde queda
+     el nombre de la Ltda. es la nota nueva, y el pie se ve igual que antes (captura revisada).
+2. [x] Inicio: el pie legal dice que los productos, plataformas, formación e I+D+I **no los
+   presta** la Ltda., y la bajada de I+D+I aclara que son productos, no estudios.
+   - Prueba: `curl` del inicio y leer el pie servido.
+3. [x] `terminos-sitio.html`: párrafo propio con que no todo lo descrito lo presta la misma
+   sociedad. `privacidad.html`: la Ltda. sigue siendo la responsable de los datos del sitio,
+   incluidas las consultas por productos, y si una consulta se deriva a otra sociedad se avisa.
+   - Prueba: `curl` de ambas y leer el texto servido.
+4. [ ] Cuando la SpA pueda facturar: nombrarla en esas mismas notas y en el pie, y revisar con
+   abogado la redacción de términos y privacidad junto con `terminos-licencia.html`.
 
 ## Pendiente del sitio (de antes, sigue abierto)
 
