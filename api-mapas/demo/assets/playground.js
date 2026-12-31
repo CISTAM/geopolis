@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Playground del demo API de Mapas: mapa base vectorial, autocompletado, geocodificación directa e inversa,
  * zona horaria, rutas y matriz. Cada respuesta se muestra en formato abierto (la del servidor) y en formato

@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Conversión de las respuestas abiertas (Photon y OSRM) al formato que usan las APIs comerciales de
  * mapas más extendidas (geocodificación, rutas, matriz y zona horaria), para que una plataforma que ya

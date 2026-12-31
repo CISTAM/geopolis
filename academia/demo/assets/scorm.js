@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Comunicación SCORM 1.2 con la plataforma (Moodle u otro LMS).
  * Si el curso se abre fuera de una plataforma (como en el demo web), no hace nada

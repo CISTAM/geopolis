@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /*
  * Arma el paquete SCORM 1.2 del módulo de ejemplo en descargas/modulo-calor-scorm12.zip.
  * Incluye solo los archivos que lista imsmanifest.xml, más el propio manifiesto.

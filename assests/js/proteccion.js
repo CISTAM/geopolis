@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /* Protección básica de contenido, común a todas las páginas de Geopolis.
    Desactiva el menú del clic derecho, el arrastre de contenido y los atajos para
    abrir las herramientas de desarrollo, ver el código fuente o guardar la página.

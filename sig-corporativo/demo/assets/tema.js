@@ -1,3 +1,4 @@
+/* © 2026 Dann LeBeau. Todos los derechos reservados. */
 /* Selector de tema Sistema / Claro / Oscuro, compartido por el visor y la mesa de soporte.
  * El script en <head> aplica el tema guardado antes de pintar; este archivo maneja el botón #btnTema
  * y avisa con el evento 'cambio-tema' para que el mapa cambie de fondo. */
