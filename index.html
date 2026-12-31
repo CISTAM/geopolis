@@ -204,7 +204,9 @@
         .srv-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:600;margin-bottom:.75rem;position:relative;z-index:1}
         .srv-card p{font-size:.84rem;color:var(--muted);line-height:1.72;position:relative;z-index:1}
         .plug-list{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-direction:column;gap:.8rem;position:relative;z-index:1}
-        .plug-list li{font-size:.84rem;color:var(--muted);line-height:1.66}
+        .plug-list li{display:flex;gap:.9rem;align-items:flex-start;font-size:.84rem;color:var(--muted);line-height:1.66}
+        .plug-ico{width:34px;height:34px;flex:0 0 34px;border-radius:9px;display:block}
+        .plug-ico.claro{background:#f4f8f6;padding:3px}
         .plug-list b{color:var(--text);font-weight:600}
         .plug-list .estado{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--muted);margin-left:.5rem;letter-spacing:.03em}
         .plug-list .estado.ok{color:var(--green)}
@@ -737,29 +739,31 @@
                 Nuestro brazo tecnológico: productos propios que llevan el análisis territorial
                 a quien lo necesita, desde el escritorio del geógrafo hasta el WhatsApp del vecino.
                 Son productos, no estudios: se contratan y se facturan por separado de los
-                servicios profesionales.
+                servicios profesionales. Los desarrolla <strong>Dann LeBeau</strong>.
             </p>
         </div>
         <div class="srv-grid">
 
             <!-- Plugins para QGIS -->
             <div class="srv-card c-green reveal srv-wide">
-                <div class="srv-ico green"><i class="fas fa-puzzle-piece"></i></div>
                 <div class="law-ref green">Código abierto · plugins para QGIS</div>
                 <h3>Plugins para QGIS</h3>
                 <p>Tres complementos propios que corren dentro de QGIS, donde ya trabaja el geógrafo. Los dos primeros están publicados en el repositorio oficial.</p>
                 <ul class="plug-list">
                     <li>
-                        <b>Territorio Nomade</b><span class="estado ok">disponible</span><br>
-                        Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla.
+                        <img class="plug-ico claro" src="assests/nomade/nomade-logo.svg" width="34" height="34" alt="Logo de Territorio Nomade">
+                        <div><b>Territorio Nomade</b><span class="estado ok">disponible</span><br>
+                        Tu comuna, provincia o región recortada y al día, lista para analizar, sin buscar ni descargar archivos. Incluye geoanálisis y láminas con plantilla.</div>
                     </li>
                     <li>
-                        <b>Atalaya</b><span class="estado">en prueba</span><br>
-                        Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando.
+                        <img class="plug-ico" src="assests/atalaya/atalaya-logo.svg" width="34" height="34" alt="Logo de Atalaya">
+                        <div><b>Atalaya</b><span class="estado">en prueba</span><br>
+                        Tsunami, aluvión, incendio forestal y multiamenaza para cualquier comuna: dónde puede pasar, a quién le llega según el Censo 2024 y cuántos minutos hay para salir caminando.</div>
                     </li>
                     <li>
-                        <b>Econometría</b><span class="estado">en desarrollo</span><br>
-                        Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo.
+                        <img class="plug-ico" src="assests/econometria/econometria-logo.svg" width="34" height="34" alt="Logo de Econometría">
+                        <div><b>Econometría</b><span class="estado">en desarrollo</span><br>
+                        Accesibilidad espacial a servicios con modelos 2SFCA y gravitacional, para medir qué tan lejos queda de verdad un consultorio o un liceo.</div>
                     </li>
                 </ul>
                 <div class="tags">
@@ -1055,7 +1059,9 @@
             <ul>
                 <li><a href="territorio-nomade.html">Territorio Nomade</a></li>
                 <li><a href="atalaya.html">Atalaya</a></li>
+                <li><a href="#idi">Econometría</a></li>
                 <li><a href="trazo.html">trazo</a></li>
+                <li><a href="#idi">Camille</a></li>
                 <li><a href="#plataforma">SITIC</a></li>
                 <li><a href="academia.html">Academia</a></li>
                 <li><a href="api-mapas.html">API de Mapas</a></li>

@@ -9,6 +9,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 ### Added
 
 - **Camille en I+D+I**: compara lo que una comuna declara en su PLADECO con lo que postuló al Sistema Nacional de Inversiones y muestra la brecha. Va como prototipo en desarrollo y sin enlace, porque `camille.geopolis.cl` todavía no responde.
+- `assests/econometria/econometria-logo.svg`, copiado del plugin, para que Econometría aparezca con su símbolo.
 
 ### Changed
 
@@ -25,7 +26,10 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
 - **SITIC pasa a pilotaje institucional.** Aparecía a la vez como producto en la lista de plataformas y como "En desarrollo · Lanzamiento próximo" en su propia sección. Ahora declara en los tres lugares que está en pilotaje con instituciones, que se trabaja caso a caso y que todavía no se ofrece como licencia.
 - **El pie se acorta a dos renglones, uno por línea.** El copyright del inicio decía "© 2026 Geopolis Consultores · Todos los derechos reservados" y ahora dice "© 2026 Geopolis". El párrafo legal pasa a "Consultoría · Sociedad de Profesionales Geopolis Consultores Limitada, RUT 78.307.503-2" y "Tecnología · productos, plataformas y formación, que se contratan y se facturan por separado": se va el detalle de boleta de honorarios y factura exenta, que no le sirve a quien lee el sitio. En las ocho páginas de producto la nota queda en un renglón: "Tecnología · se contrata y se factura por separado de la consultoría".
 - **PRRD y PCE quedan en una sola tarjeta.** Las dos las pide la misma Ley 21.364 y se contratan juntas, así que en el inicio y en el brochure van en una tarjeta, "PRRD y PCE". En la tabla de `/consultoria` siguen separadas, porque ahí cada fila declara su propio problema y su propio entregable, y en los formularios siguen siendo dos opciones. La grilla de servicios queda con nueve tarjetas, tres filas parejas de tres.
-- **Los tres plugins de QGIS quedan en una tarjeta.** Territorio Nomade y Atalaya tenían una tarjeta cada uno en I+D+I y Econometría no aparecía. Ahora van juntos en "Plugins para QGIS", cada uno con su estado (disponible, en prueba, en desarrollo) y su línea de qué hace. La tarjeta ocupa dos columnas (`.srv-wide`, que vuelve a una en móvil) y conserva los enlaces a las páginas de Nomade y de Atalaya. No se enlaza Econometría a plugins.qgis.org porque todavía no está publicado ahí.
+- **Los tres plugins de QGIS quedan en una tarjeta.** Territorio Nomade y Atalaya tenían una tarjeta cada uno en I+D+I y Econometría no aparecía. Ahora van juntos en "Plugins para QGIS", cada uno con su estado (disponible, en prueba, en desarrollo) y su línea de qué hace. La tarjeta ocupa dos columnas (`.srv-wide`, que vuelve a una en móvil) y conserva los enlaces a las páginas de Nomade y de Atalaya. No se enlaza Econometría a plugins.qgis.org porque todavía no está publicado ahí. Cada plugin va con su propio símbolo en la lista, en vez del ícono genérico de la primera versión.
+- La bajada de I+D+I declara la autoría: "Los desarrolla Dann LeBeau".
+- **La propiedad intelectual de `terminos-sitio` se acota al sitio.** Decía que los textos, la cartografía, el diseño, el código y las marcas "del sitio" son de Geopolis, que leído de corrido alcanzaba al software de los productos. Ahora dice "de este sitio" y agrega que los programas que se muestran —complementos de QGIS, plataformas y aplicaciones— tienen su propia autoría y su propia licencia. Es lo que corresponde mientras los derechos patrimoniales no se hayan cedido.
+- La columna "Tecnología" del pie suma Econometría y Camille, las dos apuntando a la sección de I+D+I, porque todavía no tienen página propia.
 
 ### Removed
 
