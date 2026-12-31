@@ -4,6 +4,24 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.15.0] - 2026-12-31
+
+### Added
+
+- **Separación de las dos líneas comerciales.** El sitio distingue ahora los servicios profesionales que presta Sociedad de Profesionales Geopolis Consultores Limitada (RUT 78.307.503-2) de los productos que se licencian con factura afecta a IVA, para no debilitar la calificación de sociedad de profesionales ante el SII.
+- Página `/consultoria` con la línea de servicios profesionales: once encargos con el problema que resuelven, el entregable y la norma que los rige (Ley 21.455, Ley 21.364, LGUC DFL-458, Ley 21.450, Ley 19.300), formulario de cotización con institución, comuna o región, tipo de estudio, plazo y presupuesto referencial, y la aclaración de que no incluye venta ni licencia de software.
+- Página `/terminos-sitio`: alcance de la información publicada, estado de las demostraciones, propiedad intelectual, servicios de terceros y disponibilidad.
+- Zona local `_licencias/`, **que no se publica**: comparador de los cinco productos licenciables y una ficha por producto (SITIC, Nomade, API de Mapas, Academia y SIG Corporativo) con sus planes, más un borrador de términos de licencia marcado `[REVISAR POR ABOGADO]`. Todos los precios quedan como `[PRECIO]` y la razón social de la SpA tras `[COMPLETAR RUT]`: la SpA está en constitución y el sitio no puede ofrecer licencias de una empresa que todavía no puede facturar.
+- `_config.yml` con `exclude: [_licencias]`, para que el build de Jekyll de GitHub Pages no copie esa carpeta al sitio publicado, y `_licencias/assets/guardia.js`, que fuera de `localhost` vacía el documento y redirige al inicio. Ninguna página pública enlaza ni nombra la carpeta, y tampoco aparece en `robots.txt`.
+- `/consultoria` y `/terminos-sitio` en el `sitemap.xml`.
+
+### Changed
+
+- El inicio explica la diferencia en la cabecera de Servicios y etiqueta la subsección "Plataformas y formación" como productos que se contratan y facturan por separado. El menú y el pie suman el enlace a `/consultoria`, y el pie declara la razón social, el RUT y el documento tributario de la línea profesional.
+- El formulario de contacto del inicio parte por el motivo (consultoría, plataformas o soporte), su lista de servicios refleja el catálogo real de once líneas más las cuatro plataformas, y avisa que los datos los procesa Formspree.
+- La métrica "100 % comprometidos con el territorio" se reemplaza por los tres socios geógrafos que firman los estudios, que es un dato verificable.
+- `/privacidad` incorpora la Ley 21.719, que rige desde el **15 de octubre de 2027** por el plazo que fijó la Ley 21.855, declara cuánto tiempo se conservan los mensajes del formulario (24 meses), el plazo de 30 días corridos para responder una solicitud y qué no se hace con los datos.
+
 ## [0.14.0] - 2026-12-29
 
 ### Added
@@ -188,6 +206,7 @@ El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 
   - Las consultas se envían como formulario y viven en `assets/js/consultas.js`, compartido con el generador.
 - Al colapsar el panel izquierdo del visualizador quedaba una franja negra de 300 px y el mapa no se ensanchaba: el panel solo se desplazaba con `transform`. Ahora colapsa con margen y el mapa recalcula su tamaño. El botón ☰ ya no tapa el título ni el zoom.
 
+[0.15.0]: https://github.com/dannlebeau/geopolis/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/dannlebeau/geopolis/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/dannlebeau/geopolis/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/dannlebeau/geopolis/compare/v0.11.1...v0.12.0

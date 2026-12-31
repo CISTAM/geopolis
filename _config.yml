@@ -1,0 +1,11 @@
+# Configuración del build de GitHub Pages (Jekyll, build legacy desde main, raíz del repo).
+#
+# Lo que aparece en `exclude` no se copia al sitio publicado. Así la línea de productos
+# con licencia vive en el repo y se ve en localhost, pero no llega a www.geopolis.cl
+# mientras la SpA no esté constituida. El prefijo `_` de la carpeta ya basta en Jekyll;
+# esta lista es el respaldo explícito.
+#
+# Al publicar la línea de productos: sacar `_licencias` de esta lista, mover las páginas
+# a la raíz y recién ahí enlazarlas desde el menú. Ver PLAN.md.
+exclude:
+  - _licencias

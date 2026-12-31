@@ -1,38 +1,80 @@
-# PLAN: nuevas líneas de servicio (Academia, API de Mapas, SIG Corporativo)
+# PLAN: separar consultoría (Ltda.) de productos con licencia (SpA)
 
-Objetivo: que Geopolis ofrezca tres líneas de servicio fijas, cada una con su página y, cuando corresponda, su plataforma.
+Objetivo: que el sitio distinga con claridad los servicios profesionales que presta la
+Sociedad de Profesionales Geopolis Consultores Limitada (RUT 78.307.503-2) de los productos
+que se licencian con factura afecta a IVA, para no debilitar la calificación de sociedad de
+profesionales ante el SII. Decidido el 2026-12-31: **todo lo vendible con licencia queda oculto**
+hasta que la SpA esté constituida, con RUT e inicio de actividades. Visible en localhost, no en
+producción.
+
+## Cómo se oculta
+
+El sitio se publica con el build **legacy (Jekyll)** de GitHub Pages desde `main`, raíz del repo
+(verificado el 2026-12-31 con `gh api repos/dannlebeau/geopolis/pages`; el repo real es
+`CISTAM/geopolis`). No existía `.nojekyll` ni `_config.yml`.
+
+1. `_config.yml` con `exclude: [_licencias]`: esos archivos **no se copian al sitio publicado**.
+   El prefijo `_` por sí solo ya basta en Jekyll; el `exclude` explícito es el respaldo.
+2. Guardia en cada página oculta: fuera de `localhost` / `127.0.0.1` redirige al inicio. Es la
+   segunda barrera, no la primera, y es disuasión: si un archivo llega a producción, su HTML se
+   puede leer igual. La protección real es la del punto 1.
+3. **Las páginas públicas no enlazan ni nombran la zona oculta.** Nada de inyectar menús por JS:
+   el HTML que llega a producción no menciona `_licencias`. Tampoco va en `robots.txt`, porque
+   eso publicaría la ruta. A la zona se entra por `/_licencias/` en local.
 
 ## Pasos
 
-1. [x] Páginas de servicio en el sitio (`academia.html`, `api-mapas.html`, `sig-corporativo.html`) y tarjetas en el inicio.
-   - Prueba: abrir las páginas en el navegador, revisar enlaces, vista de escritorio y celular.
-2. [ ] Moodle de prueba para validar paquetes SCORM (no público al principio).
-   - Prueba: un SCORM de ejemplo con quiz y certificado funciona de punta a punta.
-3. [ ] Prototipo de la API de mapas con datos de Chile (Photon o Pelias, Valhalla u OSRM, PMTiles).
-   - Prueba: tasa de acierto de geocodificación sobre una muestra de direcciones reales, medida antes de ofrecer el servicio.
+1. [x] Infraestructura de ocultamiento: `_config.yml`, `_licencias/assets/guardia.js`,
+   `_licencias/assets/zona.css` y `_licencias/README.md` con instrucciones para levantarlo.
+   - Prueba: `python -m http.server` en la raíz y abrir `http://localhost:8000/_licencias/`;
+     abrir el mismo archivo con un host distinto y comprobar que redirige.
+2. [x] Zona oculta con la línea de productos: hub comparador y una ficha por producto
+   (SITIC, Nomade, API de Mapas, Academia, SIG Corporativo), más `terminos-licencia.html`.
+   Todos los precios quedan como `[PRECIO]` y la razón social tras `[COMPLETAR RUT SpA]`.
+   - Prueba: recorrer las siete páginas en localhost, revisar enlaces internos y vista de celular.
+3. [x] Línea pública de consultoría: `consultoria.html` con los servicios de la Ltda., cada uno
+   con problema, entregable, normativa y plazo tipo, y la aclaración al pie de que no incluye
+   venta de licencias.
+   - Prueba: abrir la página, revisar los enlaces y que no aparezca ni un precio.
+4. [x] Separación en el inicio: etiqueta en la subsección de plataformas, pie legal con la razón
+   social y el RUT de la Ltda., selector de motivo en el formulario de contacto y enlace a
+   `/consultoria`.
+   - Prueba: abrir el inicio, enviar el formulario con el motivo elegido y revisar el pie.
+5. [x] Páginas legales públicas: `terminos-sitio.html` nuevo y `privacidad.html` actualizado con
+   la Ley 21.719 (rige el 15 de octubre de 2027, por la Ley 21.855) y los plazos de respuesta.
+   - Prueba: abrir ambas, revisar enlaces y fechas.
+6. [ ] Verificación en producción, **después** de que el PR se mezcle: `curl -I` sobre
+   `https://www.geopolis.cl/_licencias/` y sobre una ficha debe devolver 404.
+   - No se puede probar antes: el build de Jekyll solo corre al publicar `main`, y en este equipo
+     no hay Ruby ni contenedores para reproducirlo.
 
-## Demos
+## Checklist antes de publicar la línea de productos
 
-- [x] Academia: módulo de ejemplo en `academia/demo/` (PR aparte).
-- [x] SIG Corporativo: visor ArcGIS REST + OGC y mesa de soporte con niveles de servicio, en `sig-corporativo/demo/` (PR aparte).
-- [x] API de Mapas: playground de geocodificación, rutas y matriz, en `api-mapas/demo/` (PR aparte).
+- [ ] SpA constituida: RUT, inicio de actividades en el SII y giro.
+- [ ] Facturador electrónico emitiendo factura afecta a IVA.
+- [ ] Precios aprobados y el modelo de venta decidido (ver abajo).
+- [ ] `terminos-licencia.html` y `privacidad.html` revisados por abogado.
+- [ ] Contrato tipo y orden de compra para instituciones públicas.
+- [ ] Recién entonces: quitar `_licencias` del `exclude`, mover las páginas a la raíz y enlazarlas.
 
-## SbN y soluciones basadas en IA
+## Decisión pendiente: modelo de venta
 
-Dos líneas distintas, decidido el 2026-12-29: son dos servicios separados, no uno.
+Cambia todo el modelo y no se decide escribiendo HTML:
 
-1. [x] Página de Soluciones basadas en la Naturaleza (`soluciones-naturaleza.html`) y tarjeta en Servicios, con las tres capas (verde, azul, gris) y el alcance declarado.
-   - Prueba: abrir la página, revisar los enlaces internos y la vista de celular.
-2. [x] Página de Soluciones basadas en IA (`soluciones-ia.html`) y tarjeta en Servicios: machine learning, gemelos digitales y automatización.
-   - GEOIA se queda en I+D+I como el laboratorio; esta página es lo vendible que sale de ahí (decisión del 2026-12-29).
-   - Prueba: abrir la página y verificar que no promete capacidades que hoy no existen. Hecho: los estados se contrastaron con lo que ya declaran `catastro-arbolado.html` (el clasificador de especies y el algoritmo de inclinación siguen en ajuste) y la ficha de SITIC (lanzamiento próximo).
-3. [ ] Revisar la Estrategia de Ciudades Verdes, la Ley 21.600 (SBAP) y el Plan Nacional de Restauración de Paisajes 2021-2030, citados por la NDC, antes de afinar los argumentos de la página de SbN.
+- **SITIC** por institución (una comuna, un GORE), por usuario nombrado, o base por institución
+  más usuarios adicionales. Las tablas quedan con las dos columnas para que cualquiera calce.
+- **Nomade** por usuario nombrado con renovación anual; falta definir el traslado de equipo.
+- **API de Mapas** por peticiones/mes; falta el tramo gratuito y el rate limit por plan.
 
-Nota de alcance: Geopolis hace diagnóstico, cartografía y priorización. El diseño de obra,
-la modelación hidráulica e hidrológica, el diseño ecológico y la construcción se externalizan,
-y la página lo dice de forma explícita.
+## Pendiente del sitio (de antes, sigue abierto)
 
-## Pendiente del sitio
-
-- El sitio no tiene selector de tema Sistema / Claro / Oscuro (convención de webs). Queda para un cambio aparte que abarque todas las páginas.
-- `assests/js/proteccion.js` bloquea el menú contextual en todo el documento, sin la excepción que pide la convención para enlaces, `input`, `textarea` y `[contenteditable]`. Verificado el 2026-12-29 en /soluciones-naturaleza: el clic derecho sobre un enlace también queda bloqueado. Afecta a todas las páginas, así que va en un cambio aparte.
+- El sitio no tiene selector de tema Sistema / Claro / Oscuro (convención de webs). Queda para un
+  cambio aparte que abarque todas las páginas, las nuevas incluidas.
+- `assests/js/proteccion.js` bloquea el menú contextual en todo el documento, sin la excepción que
+  pide la convención para enlaces, `input`, `textarea` y `[contenteditable]`. Afecta a todas las
+  páginas, así que va en un cambio aparte.
+- El repo no tiene `.github/`: faltan el check de CHANGELOG, `zizmor`, `gitleaks` y Dependabot.
+- Moodle de prueba para validar paquetes SCORM y prototipo de la API de mapas con datos de Chile
+  (pasos 2 y 3 del plan anterior, sin empezar).
+- Revisar la Estrategia de Ciudades Verdes, la Ley 21.600 (SBAP) y el Plan Nacional de
+  Restauración de Paisajes 2021-2030 antes de afinar los argumentos de la página de SbN.
